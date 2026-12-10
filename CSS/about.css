@@ -1,0 +1,702 @@
+/* =========================
+   ABOUT PAGE
+   farfalla_LUNA
+========================= */
+
+/* PAGE BASE */
+.about-main {
+  width: 100%;
+  overflow: hidden;
+}
+
+.about-main .section {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 100px 20px;
+}
+
+/* SECTION CONTENT WIDTH */
+.about-section-heading,
+.about-overview-content,
+.about-concept-content,
+.about-philosophy-content,
+.about-position-content,
+.about-approach-content,
+.about-profile-content,
+.about-links-list,
+.about-history {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* PAGE HERO */
+.about .page-hero {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 100px 20px 80px;
+}
+
+.about-hero .eyebrow {
+  color: var(--blue-bright);
+  letter-spacing: 0.28em;
+  font-size: 0.75rem;
+  margin-bottom: 20px;
+}
+
+.about-hero h1 {
+  font-family: var(--number);
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  text-shadow: var(--glow);
+}
+
+.about-hero p {
+  color: var(--white);
+  line-height: 2;
+  letter-spacing: 0.12em;
+}
+
+/* SECTION HEADINGS */
+.about-section-heading {
+  margin-bottom: 42px;
+  text-align: center;
+}
+
+.about-section-heading span {
+  display: block;
+  color: var(--blue-bright);
+  font-family: var(--number);
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+  margin-bottom: 12px;
+}
+
+.about-section-heading h2 {
+  color: var(--white);
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* SECTION TEXT */
+.about-main p {
+  color: var(--white);
+  line-height: 2.2;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+}
+
+.about-lead {
+  color: var(--white) !important;
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+  line-height: 2;
+  margin-bottom: 24px;
+}
+
+/* OVERVIEW */
+.about-overview-content {
+  text-align: center;
+}
+
+/* CONCEPT */
+.about-concept-content {
+  padding: 48px 30px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(3, 8, 23, 0.22);
+  text-align: center;
+}
+
+.about-concept-content p + p {
+  margin-top: 20px;
+}
+
+/* PHILOSOPHY */
+.about-philosophy-content {
+  text-align: center;
+}
+
+.about-philosophy-content blockquote {
+  margin: 0 auto 28px;
+  color: var(--lavender);
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  line-height: 1.9;
+  letter-spacing: 0.1em;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
+}
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 48px;
+}
+
+.about-value-item {
+  padding: 26px 12px;
+  border: 1px solid var(--line);
+  background: rgba(3, 8, 23, 0.58);
+  text-align: center;
+}
+
+.about-value-item p {
+  color: var(--blue-bright);
+  font-family: var(--number);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+/* POSITION */
+.about-position-content {
+  text-align: center;
+}
+
+.about-position-content p + p {
+  margin-top: 20px;
+}
+
+/* CREATIVE APPROACH */
+.about-approach-content {
+  padding: 42px;
+  border-left: 2px solid var(--violet);
+  background: rgba(9, 22, 51, 0.55);
+}
+
+/* PROFILE */
+.about-profile-content {
+  padding: 48px 40px;
+  border: 1px solid var(--line);
+  background: rgba(3, 8, 23, 0.72);
+  text-align: center;
+}
+
+.about-profile-name {
+  color: var(--white) !important;
+  font-family: var(--number);
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+
+.about-profile-content h3 {
+  color: var(--blue-bright);
+  font-size: 0.9rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  margin-bottom: 28px;
+}
+
+.about-profile-description {
+  margin-bottom: 32px;
+}
+
+.about-specialties {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-specialties li {
+  padding: 10px 18px;
+  border: 1px solid var(--line);
+  color: var(--lavender);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+}
+
+/* LINKS */
+.about-links-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.about-link-item {
+  display: block;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  background: rgba(3, 8, 23, 0.5);
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-link-item:hover {
+  border-color: var(--blue);
+  background: rgba(121, 170, 255, 0.15);
+  transform: translateY(-3px);
+}
+
+/* ACTIVITIES & HISTORY */
+.about-history {
+  max-width: 680px;
+}
+
+.about-history-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.about-history-year {
+  color: var(--blue-bright) !important;
+  font-family: var(--number);
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+}
+
+/* CONTACT CTA */
+.about-contact {
+  text-align: center;
+  padding-bottom: 120px !important;
+}
+
+.about-contact p {
+  margin-bottom: 28px;
+}
+
+/* =========================
+   PANORAMA BACKGROUND
+   FULL WIDTH / SAME DISPLAY
+========================= */
+
+.about #main > .page-hero,
+.about #main > .section:nth-of-type(2),
+.about #main > .section:nth-of-type(3) {
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  background-color: var(--navy-950);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center center;
+}
+
+/* IMAGE 1 : HERO */
+.about #main > .page-hero {
+  background-image:
+    linear-gradient(
+      rgba(3, 8, 23, 0.18),
+      rgba(3, 8, 23, 0.32)
+    ),
+    url("../images/background/about_panorama_1.png");
+}
+
+/* IMAGE 2 : CONCEPT */
+.about #main > .section:nth-of-type(2) {
+  background-image:
+    linear-gradient(
+      rgba(3, 8, 23, 0.28),
+      rgba(3, 8, 23, 0.38)
+    ),
+    url("../images/background/about_panorama_2.png");
+}
+
+/* IMAGE 3 : PHILOSOPHY */
+.about #main > .section:nth-of-type(3) {
+  background-image:
+    linear-gradient(
+      rgba(3, 8, 23, 0.28),
+      rgba(3, 8, 23, 0.42)
+    ),
+    url("../images/background/about_panorama_3.png");
+}
+
+
+/* =========================
+   POSITION & CREATIVE APPROACH
+   CONNECTED BACKGROUND
+========================= */
+
+/* POSITION : 境界を越える光 */
+.about #main > .section:nth-of-type(4) {
+  background-color: var(--navy-950);
+  background-image:
+    linear-gradient(
+      rgba(3, 8, 23, 0.32),
+      rgba(3, 8, 23, 0.48)
+    ),
+    url("../images/background/position.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* CREATIVE APPROACH : 思考を形にする光 */
+.about #main > .section:nth-of-type(5) {
+  background-color: var(--navy-950);
+  background-image:
+    linear-gradient(
+      rgba(3, 8, 23, 0.38),
+      rgba(3, 8, 23, 0.52)
+    ),
+    url("../images/background/creative-approach.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .about-main .section {
+    padding: 72px 20px;
+  }
+
+  .about .page-hero {
+    min-height: 380px;
+    padding: 80px 20px 60px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .about-value-item {
+    padding: 20px;
+  }
+
+  .about-concept-content,
+  .about-profile-content {
+    padding: 32px 22px;
+  }
+
+  .about-approach-content {
+    padding: 28px 22px;
+  }
+
+  .about-links-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-history-item {
+    grid-template-columns: 76px 1fr;
+    gap: 14px;
+  }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  .about-link-item {
+    transition: none;
+  }
+}
+
+/* =========================
+   WISTERIA DECORATION
+   Hanging & Swaying
+========================= */
+
+.about-main {
+  position: relative;
+}
+
+/* 藤の装飾レイヤー */
+.wisteria-decoration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 520px;
+  z-index: 5;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* 元画像は装飾レイヤーの疑似要素で表示 */
+.wisteria-decoration img {
+  display: none;
+}
+
+/* 左右の藤 */
+.wisteria-decoration::before,
+.wisteria-decoration::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 25%;
+  height: 480px;
+  background-image: url("../images/wisteria-overlay.png");
+  background-repeat: no-repeat;
+  background-size: 200% 100%;
+  transform-origin: top center;
+  will-change: transform;
+}
+
+/* 左側 */
+.wisteria-decoration::before {
+  left: 0;
+  background-position: left top;
+  animation: wisteria-sway-left 6s ease-in-out infinite alternate;
+}
+
+/* 右側 */
+.wisteria-decoration::after {
+  right: 0;
+  background-position: right top;
+  animation: wisteria-sway-right 7.5s ease-in-out infinite alternate;
+}
+
+/* 左の揺れ */
+@keyframes wisteria-sway-left {
+  0% {
+    transform: rotate(-1.5deg);
+  }
+  100% {
+    transform: rotate(1.5deg);
+  }
+}
+
+/* 右の揺れ */
+@keyframes wisteria-sway-right {
+  0% {
+    transform: rotate(1.2deg);
+  }
+  100% {
+    transform: rotate(-1.8deg);
+  }
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  .wisteria-decoration {
+    height: 360px;
+  }
+
+  .wisteria-decoration::before,
+  .wisteria-decoration::after {
+    width: 30%;
+    height: 340px;
+  }
+}
+
+/* 動きを抑える設定 */
+@media (prefers-reduced-motion: reduce) {
+  .wisteria-decoration::before,
+  .wisteria-decoration::after {
+    animation: none;
+  }
+}
+
+/* =========================
+   WISTERIA FLOW MOTION
+   風を受けて波打つ藤
+========================= */
+
+@keyframes wisteria-wave-left {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-1deg);
+  }
+  20% {
+    transform: translate3d(5px, 3px, 0) rotate(1.5deg);
+  }
+  45% {
+    transform: translate3d(11px, 8px, 0) rotate(3deg);
+  }
+  70% {
+    transform: translate3d(4px, 5px, 0) rotate(0deg);
+  }
+}
+
+@keyframes wisteria-wave-right {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(1deg);
+  }
+  25% {
+    transform: translate3d(-5px, 4px, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(-12px, 9px, 0) rotate(-3deg);
+  }
+  75% {
+    transform: translate3d(-4px, 5px, 0) rotate(0deg);
+  }
+}
+
+/* 左右の藤 */
+.wisteria-left {
+  transform-origin: top center;
+  animation: wisteria-wave-left 8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.wisteria-right {
+  transform-origin: top center;
+  animation: wisteria-wave-right 9s ease-in-out infinite;
+  animation-delay: -2s;
+  will-change: transform;
+}
+
+/* 動きを控えめにする設定 */
+@media (prefers-reduced-motion: reduce) {
+  .wisteria-left,
+  .wisteria-right {
+    animation: none;
+  }
+}
+
+/* =========================
+   PROFILE VISUAL
+========================= */
+
+.profile-section > .eyebrow,
+.profile-section > h2 {
+  text-align: center;
+}
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 72px);
+  width: 100%;
+  max-width: 1000px;
+  margin: 55px auto 0;
+}
+
+.profile-visual {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: rgba(3, 8, 23, 0.5);
+  box-shadow: 0 0 35px rgba(121, 170, 255, 0.12);
+}
+
+.profile-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.profile-information {
+  min-width: 0;
+  text-align: left;
+}
+
+.profile-label {
+  color: var(--blue-bright) !important;
+  font-family: var(--number);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  margin-bottom: 16px;
+}
+
+.profile-name {
+  color: var(--white);
+  font-family: var(--number);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.profile-role {
+  color: var(--blue-bright) !important;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 28px;
+}
+
+.profile-intro,
+.profile-message {
+  line-height: 2.1;
+  margin-bottom: 26px;
+}
+
+.profile-specialty {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 26px;
+}
+
+.profile-specialty h4 {
+  color: var(--blue-bright);
+  font-family: var(--number);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  margin-bottom: 16px;
+}
+
+.profile-specialty ul {
+  display: grid;
+  gap: 12px;
+  padding-left: 18px;
+  color: var(--lavender);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+.profile-anonymity {
+  color: var(--muted) !important;
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+
+/* PROFILE MOBILE */
+
+@media (max-width: 768px) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    margin-top: 38px;
+  }
+
+  .profile-visual {
+    width: min(78%, 340px);
+  }
+
+  .profile-information {
+    text-align: center;
+  }
+
+  .profile-specialty ul {
+    display: inline-grid;
+    text-align: left;
+  }
+
+  .profile-name {
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
+  }
+}

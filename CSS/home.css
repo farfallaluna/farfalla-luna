@@ -1,0 +1,1281 @@
+
+/* ========================================
+   HOME — farfalla_LUNA
+   Midnight Navy × Cinematic
+======================================== */
+
+
+/* ========================================
+   01. HERO
+======================================== */
+
+.home .hero {
+    position: relative;
+    isolation: isolate;
+    min-height: min(760px, 90vh);
+    padding: clamp(90px, 12vw, 160px) max(7vw, 24px);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 8, 23, 0.82) 0%,
+            rgba(3, 8, 23, 0.48) 48%,
+            rgba(3, 8, 23, 0.08) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(3, 8, 23, 0.35),
+            transparent 55%
+        ),
+        url("../images/background/home-hero.png")
+        center center / cover no-repeat;
+    background-color: var(--navy-950);
+}
+
+.home .hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.home .hero-moon,
+.home .hero-light,
+.home .hero-stars,
+.home .hero::after {
+    display: none;
+}
+
+
+/* ========================================
+   02. HERO CONTENT
+======================================== */
+
+.home .hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 760px);
+}
+
+.home .hero-content .eyebrow {
+    color: var(--blue-bright);
+    font-family: var(--sans);
+    font-size: 15px;
+    letter-spacing: 0.22em;
+}
+
+.home .hero-content h1 {
+    margin: 24px 0;
+    color: var(--white);
+    font-size: clamp(44px, 6.5vw, 82px);
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: 0.12em;
+    text-shadow: 0 0 30px rgba(120, 165, 255, 0.2);
+}
+
+.home .hero-content h1 span {
+    color: var(--blue-bright);
+}
+
+.home .hero-description {
+    color: var(--silver);
+    font-size: clamp(17px, 1.7vw, 20px);
+    line-height: 2.2;
+    letter-spacing: 0.07em;
+}
+
+.home .hero-services {
+    margin-top: 22px;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 14px;
+    letter-spacing: 0.1em;
+}
+
+
+/* ========================================
+   03. CTA BUTTONS
+======================================== */
+
+.home .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 34px;
+}
+
+.home .hero-actions .button {
+    min-width: 190px;
+    min-height: 48px;
+    padding: 12px 24px;
+    font-size: 16px;
+    letter-spacing: 0.08em;
+}
+
+.home .hero-actions .button-primary {
+    background: rgba(73, 111, 184, 0.55);
+    border: 1px solid var(--blue);
+}
+
+.home .hero-actions .button-secondary {
+    background: rgba(3, 8, 23, 0.35);
+    border: 1px solid var(--line);
+}
+
+.home .hero-actions .button:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--glow);
+}
+
+.home .hero-note {
+    margin-top: 28px;
+    color: var(--white);
+    font-size: 16px;
+    letter-spacing: 0.09em;
+}
+
+
+/* ========================================
+   04. SCROLL INDICATOR
+======================================== */
+
+.home .hero-scroll {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: var(--silver);
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    transform: translateX(-50%);
+}
+
+.home .scroll-line {
+    width: 1px;
+    height: 38px;
+    background: linear-gradient(
+        to bottom,
+        var(--blue-bright),
+        transparent
+    );
+}
+
+
+/* ========================================
+   05. HOME SECTIONS
+======================================== */
+
+.home .introduction {
+    padding: clamp(90px, 11vw, 140px) 24px;
+    text-align: center;
+}
+
+.home .services {
+    padding-top: 70px;
+}
+
+.home .services .service-grid article:nth-child(2) {
+    background: linear-gradient(
+        145deg,
+        rgba(59, 77, 139, 0.65),
+        rgba(5, 14, 35, 0.9)
+    );
+}
+
+
+/* ========================================
+   06. INTRODUCTION
+   Editorial Typography
+======================================== */
+
+.home .introduction .eyebrow {
+    margin-bottom: 28px;
+    font-size: 11px;
+    letter-spacing: 0.28em;
+}
+
+.home .introduction h2 {
+    margin: 0 0 38px;
+    color: var(--white);
+    font-size: clamp(25px, 3.2vw, 36px);
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0.12em;
+}
+
+.home .introduction p {
+    max-width: 700px;
+    margin: 0 auto 22px;
+    color: var(--silver);
+    font-size: clamp(15px, 1.25vw, 17px);
+    line-height: 2.2;
+    letter-spacing: 0.045em;
+    text-align: center;
+}
+
+.home .introduction p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   07. WORKS — MUSEUM GALLERY
+======================================== */
+
+.home .works {
+    position: relative;
+    isolation: isolate;
+    max-width: none;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(3, 8, 23, 0.48),
+            rgba(3, 8, 23, 0.68)
+        ),
+        url("../images/background/works-museum-bg.png")
+        center center / cover no-repeat;
+    background-color: var(--navy-950);
+}
+
+
+/* ========================================
+   08. PHILOSOPHY
+======================================== */
+
+.home .philosophy {
+    padding-top: clamp(90px, 12vw, 150px);
+    padding-bottom: clamp(90px, 12vw, 150px);
+}
+
+
+/* ========================================
+   09. WHY
+   Editorial / Refined Typography
+======================================== */
+
+.home .why {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: clamp(100px, 12vw, 150px) 40px;
+    text-align: center;
+}
+
+.home .why-heading {
+    max-width: 680px;
+    margin: 0 auto 75px;
+}
+
+.home .why-heading .eyebrow {
+    margin-bottom: 24px;
+    color: var(--blue-bright);
+    font-size: 11px;
+    letter-spacing: 0.28em;
+}
+
+.home .why-heading h2 {
+    margin: 0 0 20px;
+    color: var(--white);
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.12em;
+}
+
+.home .why-lead {
+    margin: 0;
+    color: var(--silver);
+    font-size: 14px;
+    line-height: 2.1;
+    letter-spacing: 0.06em;
+}
+
+.home .why-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid rgba(180, 200, 255, 0.3);
+    border-bottom: 1px solid rgba(180, 200, 255, 0.3);
+}
+
+.home .why-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 38px 34px 42px;
+    text-align: left;
+}
+
+.home .why-item + .why-item {
+    border-left: 1px solid rgba(180, 200, 255, 0.25);
+}
+
+/* 数字：本文と調和するセリフ体 */
+
+.home .why-number {
+    display: block;
+    margin-bottom: 34px;
+    color: var(--lavender);
+    font-family: var(--number);
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1;
+}
+
+.home .why-content h3 {
+    margin: 0 0 20px;
+    color: var(--white);
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.07em;
+}
+
+.home .why-content p {
+    max-width: 290px;
+    margin: 0;
+    color: var(--silver);
+    font-size: 14px;
+    line-height: 2.15;
+    letter-spacing: 0.035em;
+}
+
+.home .why-mark {
+    align-self: flex-end;
+    margin-top: 28px;
+    color: rgba(174, 187, 255, 0.65);
+    font-size: 15px;
+}
+
+@media (hover: hover) {
+    .home .why-item {
+        transition: background 0.4s ease;
+    }
+
+    .home .why-item:hover {
+        background: linear-gradient(
+            145deg,
+            rgba(72, 105, 180, 0.09),
+            transparent 75%
+        );
+    }
+
+    .home .why-item:hover .why-number {
+        text-shadow: 0 0 18px rgba(142, 164, 255, 0.5);
+    }
+}
+
+
+/* ========================================
+   10. PROCESS
+   Icon × Number × Arrow
+======================================== */
+
+.home .process {
+    padding-top: 90px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+.home .process-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 48px;
+    max-width: 1080px;
+    margin: 75px auto 0;
+    padding: 0;
+    border: none;
+    list-style: none;
+}
+
+.home .process-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    min-height: auto;
+    padding: 12px 8px 20px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: center;
+}
+
+.home .process-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 20px;
+    color: #AEBBFF;
+    filter: drop-shadow(0 0 12px rgba(142, 164, 255, 0.16));
+}
+
+.home .process-icon svg {
+    display: block;
+    width: 58px;
+    height: 58px;
+    overflow: visible;
+}
+
+/* WHYと同じ数字フォント */
+
+.home .process-number {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--lavender);
+    font-family: var(--number);
+    font-size: 34px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    line-height: 1;
+}
+
+.home .process-item h3 {
+    min-height: 3.6em;
+    margin: 0 0 12px;
+    color: var(--white);
+    font-family: var(--serif);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+}
+
+.home .process-item p {
+    max-width: 220px;
+    margin: 0;
+    color: var(--silver);
+    font-size: 14px;
+    line-height: 2.1;
+    letter-spacing: 0.035em;
+}
+
+.home .process-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 31px;
+    right: -38px;
+    width: 28px;
+    height: 1px;
+    background: rgba(174, 187, 255, 0.75);
+}
+
+.home .process-item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 26px;
+    right: -38px;
+    width: 9px;
+    height: 9px;
+    border-top: 1px solid #AEBBFF;
+    border-right: 1px solid #AEBBFF;
+    transform: rotate(45deg);
+}
+
+
+/* ========================================
+   11. CONTACT
+======================================== */
+
+.home .contact-cta {
+    padding-top: 100px;
+    padding-bottom: 110px;
+}
+
+
+/* ========================================
+   12. ANIMATIONS
+======================================== */
+
+@keyframes hero-content-in {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes scroll-line-move {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scaleY(0.7);
+        transform-origin: top;
+    }
+
+    50% {
+        opacity: 1;
+        transform: scaleY(1);
+        transform-origin: top;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .home .hero-content {
+        animation: hero-content-in 1.6s ease both;
+    }
+
+    .home .scroll-line {
+        animation: scroll-line-move 2s ease-in-out infinite;
+    }
+}
+
+
+/* ========================================
+   13. TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .home .why {
+        max-width: 650px;
+        padding-right: 28px;
+        padding-left: 28px;
+    }
+
+    .home .why-item {
+        padding: 30px 22px;
+    }
+
+    .home .why-number {
+        font-size: 34px;
+        margin-bottom: 28px;
+    }
+
+    .home .why-content h3 {
+        font-size: 15px;
+    }
+
+    .home .why-content p {
+        font-size: 13px;
+    }
+
+    .home .process-list {
+        gap: 28px;
+    }
+
+    .home .process-item p {
+        font-size: 13px;
+    }
+
+    .home .process-item:not(:last-child)::after {
+        right: -24px;
+        width: 18px;
+    }
+
+    .home .process-item:not(:last-child)::before {
+        right: -24px;
+    }
+}
+
+
+/* ========================================
+   14. MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    .home .hero {
+        min-height: 760px;
+        padding: 100px 24px 110px;
+        background:
+            linear-gradient(
+                90deg,
+                rgba(3, 8, 23, 0.78),
+                rgba(3, 8, 23, 0.38)
+            ),
+            linear-gradient(
+                0deg,
+                rgba(3, 8, 23, 0.5),
+                transparent
+            ),
+            url("../images/background/home-hero.png")
+            center center / cover no-repeat;
+        background-position: center center;
+    }
+
+    .home .hero-content h1 {
+        font-size: clamp(38px, 9vw, 56px);
+    }
+
+    .home .hero-description {
+        font-size: 16px;
+        line-height: 2.1;
+    }
+
+    .home .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home .hero-actions .button {
+        width: min(100%, 280px);
+    }
+
+    .home .hero-note {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .home .hero-scroll {
+        bottom: 20px;
+    }
+
+    /* INTRODUCTION */
+
+    .home .introduction {
+        padding: 85px 24px 95px;
+    }
+
+    .home .introduction .eyebrow {
+        margin-bottom: 22px;
+    }
+
+    .home .introduction h2 {
+        margin-bottom: 30px;
+        font-size: clamp(22px, 6vw, 28px);
+        line-height: 1.8;
+        letter-spacing: 0.08em;
+    }
+
+    .home .introduction p {
+        font-size: 14px;
+        line-height: 2.15;
+        letter-spacing: 0.035em;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    /* WHY */
+
+    .home .why {
+        padding: 85px 24px 95px;
+    }
+
+    .home .why-heading {
+        margin-bottom: 45px;
+    }
+
+    .home .why-heading h2 {
+        font-size: 27px;
+    }
+
+    .home .why-lead {
+        font-size: 13px;
+        line-height: 2.1;
+    }
+
+    .home .why-list {
+        grid-template-columns: 1fr;
+        border-bottom: none;
+    }
+
+    .home .why-item {
+        display: grid;
+        grid-template-columns: 52px 1fr;
+        column-gap: 18px;
+        padding: 30px 8px;
+    }
+
+    .home .why-item + .why-item {
+        border-left: none;
+        border-top: 1px solid rgba(180, 200, 255, 0.25);
+    }
+
+    .home .why-number {
+        grid-row: 1 / 3;
+        margin: 3px 0 0;
+        font-size: 32px;
+    }
+
+    .home .why-content h3 {
+        margin-bottom: 12px;
+        font-size: 16px;
+    }
+
+    .home .why-content p {
+        max-width: none;
+        font-size: 14px;
+        line-height: 2.1;
+    }
+
+    .home .why-mark {
+        display: none;
+    }
+
+    /* PROCESS：縦並び */
+
+    .home .process {
+        padding: 80px 24px 90px;
+    }
+
+    .home .process-list {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-top: 50px;
+    }
+
+    .home .process-item {
+        padding: 20px 15px 35px;
+    }
+
+    .home .process-icon {
+        width: 62px;
+        height: 62px;
+        margin-bottom: 12px;
+    }
+
+    .home .process-icon svg {
+        width: 54px;
+        height: 54px;
+    }
+
+    .home .process-number {
+        margin-bottom: 12px;
+        font-size: 30px;
+    }
+
+    .home .process-item h3 {
+        min-height: auto;
+        margin-bottom: 10px;
+        font-size: 15px;
+    }
+
+    .home .process-item p {
+        max-width: 300px;
+        font-size: 14px;
+        line-height: 2.1;
+    }
+
+    /* 縦方向の矢印 */
+
+    .home .process-item:not(:last-child)::after {
+        top: auto;
+        bottom: 8px;
+        left: 50%;
+        right: auto;
+        width: 1px;
+        height: 22px;
+        background: linear-gradient(
+            to bottom,
+            rgba(174, 187, 255, 0.8),
+            rgba(174, 187, 255, 0.2)
+        );
+    }
+
+    .home .process-item:not(:last-child)::before {
+        top: auto;
+        bottom: 8px;
+        left: calc(50% - 4px);
+        right: auto;
+        width: 8px;
+        height: 8px;
+        transform: rotate(135deg);
+    }
+
+    /* CONTACT */
+
+    .home .contact-cta {
+        padding: 80px 24px 90px;
+    }
+}
+
+
+/* ========================================
+   15. REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .home .hero-content {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        animation: none;
+    }
+
+    .home .scroll-line {
+        animation: none;
+    }
+}
+
+
+/* ========================================
+   16. WORKS — HORIZONTAL GALLERY
+   スクロールバー非表示・操作性維持
+======================================== */
+
+.home .works-horizontal {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 22px;
+    width: 100%;
+    max-width: var(--content);
+    margin: 20px auto;
+    padding: 30px 4px 40px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x proximity;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+}
+
+.home .works-horizontal::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+.home .works-horizontal article {
+    flex: 0 0 min(300px, 78vw);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.home .works-horizontal.is-dragging {
+    cursor: grabbing;
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+    user-select: none;
+}
+
+.home .works-horizontal.is-dragging a {
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    .home .works-horizontal {
+        gap: 16px;
+        padding: 20px 4px 28px;
+    }
+
+    .home .works-horizontal article {
+        flex-basis: 78vw;
+    }
+}
+
+/* ========================================
+   MOONLIGHT EFFECT
+   farfalla_LUNA — HERO
+======================================== */
+
+/* エフェクトレイヤー */
+
+.home .hero-background {
+    z-index: 1;
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* 月の位置に合わせた光のエリア */
+
+.home .hero-background .hero-moon {
+    display: block;
+    position: absolute;
+    top: 8%;
+    left: 15%;
+    width: clamp(190px, 20vw, 310px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* 月の外側に広がる光輪 */
+
+.home .moon-halo {
+    position: absolute;
+    inset: -28%;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(190, 215, 255, 0.18) 0%,
+        rgba(150, 190, 255, 0.12) 35%,
+        rgba(100, 150, 255, 0.06) 58%,
+        transparent 72%
+    );
+    filter: blur(16px);
+    animation: moon-halo-breathe 7s ease-in-out infinite;
+}
+
+/* 月から放たれる柔らかな光 */
+
+.home .moon-glow {
+    position: absolute;
+    inset: -10%;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(220, 235, 255, 0.28) 0%,
+        rgba(160, 195, 255, 0.13) 42%,
+        transparent 70%
+    );
+    filter: blur(12px);
+    animation: moon-glow-pulse 5s ease-in-out infinite alternate;
+}
+
+/* 月の表面をなぞる光 */
+
+.home .moon-shimmer {
+    position: absolute;
+    inset: 2%;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        transparent 35%,
+        rgba(225, 240, 255, 0.12) 48%,
+        transparent 62%
+    );
+    filter: blur(9px);
+    animation: moon-shimmer-move 9s ease-in-out infinite;
+}
+
+/* 月光の揺らぎ */
+
+.home .hero-background .hero-light {
+    display: block;
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(
+            ellipse at 24% 17%,
+            rgba(160, 195, 255, 0.12) 0%,
+            rgba(110, 160, 255, 0.05) 18%,
+            transparent 38%
+        );
+    opacity: 0.75;
+    animation: moonlight-breathe 8s ease-in-out infinite;
+}
+
+/* 星のきらめき */
+
+.home .hero-background .hero-stars {
+    display: block;
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle, rgba(230, 240, 255, 0.9) 1px, transparent 1.8px),
+        radial-gradient(circle, rgba(160, 195, 255, 0.7) 1px, transparent 2px);
+    background-size: 137px 131px, 193px 177px;
+    background-position: 20px 30px, 85px 75px;
+    opacity: 0.22;
+    animation: stars-twinkle 6s ease-in-out infinite alternate;
+}
+
+/* 浮遊する光の粒子 */
+
+.home .hero-particles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.home .hero-particles span {
+    position: absolute;
+    display: block;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #DCEAFF;
+    box-shadow:
+        0 0 7px rgba(180, 210, 255, 0.9),
+        0 0 16px rgba(120, 165, 255, 0.65);
+    opacity: 0;
+    animation: particle-float 8s ease-in-out infinite;
+}
+
+.home .hero-particles span:nth-child(1) {
+    top: 15%;
+    left: 29%;
+    animation-delay: 0s;
+}
+
+.home .hero-particles span:nth-child(2) {
+    top: 25%;
+    left: 38%;
+    animation-delay: 1.5s;
+}
+
+.home .hero-particles span:nth-child(3) {
+    top: 12%;
+    left: 48%;
+    animation-delay: 3s;
+}
+
+.home .hero-particles span:nth-child(4) {
+    top: 36%;
+    left: 20%;
+    animation-delay: 2s;
+}
+
+.home .hero-particles span:nth-child(5) {
+    top: 30%;
+    left: 56%;
+    animation-delay: 4s;
+}
+
+.home .hero-particles span:nth-child(6) {
+    top: 18%;
+    left: 65%;
+    animation-delay: 1s;
+}
+
+.home .hero-particles span:nth-child(7) {
+    top: 43%;
+    left: 43%;
+    animation-delay: 5s;
+}
+
+.home .hero-particles span:nth-child(8) {
+    top: 10%;
+    left: 78%;
+    animation-delay: 2.5s;
+}
+
+
+/* ========================================
+   MOONLIGHT ANIMATIONS
+======================================== */
+
+@keyframes moon-halo-breathe {
+    0%, 100% {
+        opacity: 0.55;
+        transform: scale(0.96);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+}
+
+@keyframes moon-glow-pulse {
+    from {
+        opacity: 0.55;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.06);
+    }
+}
+
+@keyframes moon-shimmer-move {
+    0%, 100% {
+        opacity: 0.2;
+        transform: rotate(-8deg);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: rotate(8deg);
+    }
+}
+
+@keyframes moonlight-breathe {
+    0%, 100% {
+        opacity: 0.45;
+    }
+
+    50% {
+        opacity: 0.9;
+    }
+}
+
+@keyframes stars-twinkle {
+    from {
+        opacity: 0.12;
+    }
+
+    to {
+        opacity: 0.32;
+    }
+}
+
+@keyframes particle-float {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 15px, 0) scale(0.6);
+    }
+
+    30% {
+        opacity: 0.8;
+    }
+
+    70% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate3d(12px, -35px, 0) scale(1.2);
+    }
+}
+
+
+/* 動きを抑える設定 */
+
+@media (prefers-reduced-motion: reduce) {
+    .home .moon-halo,
+    .home .moon-glow,
+    .home .moon-shimmer,
+    .home .hero-light,
+    .home .hero-stars,
+    .home .hero-particles span {
+        animation: none;
+    }
+}
+
+/* ========================================
+   CURSOR BUTTERFLY
+   farfalla_LUNA
+======================================== */
+
+.cursor-butterfly {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+
+    width: 90px;
+    height: 90px;
+
+    pointer-events: none;
+    opacity: 0;
+
+    transform:
+        translate(-50%, -50%)
+        rotate(var(--rotation, 0deg));
+
+    filter:
+        drop-shadow(0 0 8px rgba(100, 230, 255, 0.8))
+        drop-shadow(0 0 20px rgba(70, 190, 255, 0.5));
+
+    transition: opacity 0.8s ease;
+}
+
+/* 画像 */
+
+.cursor-butterfly img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* 初回表示 */
+
+.cursor-butterfly.is-visible {
+    opacity: 1;
+}
+
+/* 浮遊する動き */
+
+.cursor-butterfly.is-visible img {
+    animation: butterfly-float 3s ease-in-out infinite;
+}
+
+@keyframes butterfly-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* 消える演出 */
+
+.cursor-butterfly.is-disappearing {
+    opacity: 0;
+    transition:
+        opacity 1s ease,
+        filter 1s ease;
+    filter:
+        drop-shadow(0 0 35px rgba(150, 220, 255, 0));
+}
+
+.cursor-butterfly.is-disappearing img {
+    animation: butterfly-vanish 1s ease forwards;
+}
+
+@keyframes butterfly-vanish {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+
+    40% {
+        transform: translateY(-20px) scale(1.1);
+    }
+
+    100% {
+        transform: translateY(-55px) scale(0.75);
+    }
+}
+
+/* 動きを抑える設定 */
+
+@media (prefers-reduced-motion: reduce) {
+    .cursor-butterfly,
+    .cursor-butterfly.is-visible img,
+    .cursor-butterfly.is-disappearing img {
+        animation: none;
+        transition: none;
+    }
+}
+/* ========================================
+   HOME — WORKS IMAGE DISPLAY
+   Antique Silver Gallery
+======================================== */
+
+.home .works-horizontal article {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.home .works-horizontal article > a {
+    display: block;
+    width: 100%;
+}
+
+.home .works-horizontal article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 18px;
+    object-fit: contain;
+}

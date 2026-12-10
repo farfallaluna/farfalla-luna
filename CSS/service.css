@@ -1,0 +1,222 @@
+
+/* =========================
+   SERVICES PAGE
+========================= */
+
+/* PAGE HERO */
+.service .page-hero {
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.service .page-hero > * {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================
+   SERVICE SECTIONS
+========================= */
+
+.service .section {
+  width: 100%;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.service .section > .eyebrow,
+.service .section > h2 {
+  text-align: center;
+}
+
+/* SECTION SPACING */
+.service-section {
+  margin-bottom: 70px;
+  padding: 40px;
+  background: rgba(7, 19, 46, 0.35);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+/* SECTION TITLE */
+.service-section h2 {
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* SECTION TEXT */
+.service-section > p:not(.eyebrow) {
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+/* SUB HEADING */
+.service-section h3 {
+  margin-top: 35px;
+  margin-bottom: 15px;
+  color: #dce8ff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+/* =========================
+   SERVICE LIST
+========================= */
+
+.service-section ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+  margin: 18px 0 0;
+  padding: 0;
+  color: var(--muted);
+  list-style: none;
+}
+
+.service-section li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* LIST MARKER */
+.service-section li::before {
+  content: "✦";
+  margin-right: 12px;
+  color: #b9caff;
+  font-size: 10px;
+}
+
+/* =========================
+   CREATIVE DIRECTION
+========================= */
+
+.creative-direction {
+  margin-top: 90px;
+  margin-bottom: 80px;
+  padding: 55px 40px;
+  background: rgba(35, 48, 91, 0.22);
+  border: 1px solid rgba(190, 205, 255, 0.3);
+  border-radius: 6px;
+  text-align: center !important;
+}
+
+.creative-direction > .eyebrow,
+.creative-direction > h2 {
+  text-align: center;
+}
+
+.creative-direction > p:not(.eyebrow) {
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.creative-direction > a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 30px;
+  color: #ffffff;
+  background: rgba(35, 48, 91, 0.75);
+  border: 1px solid rgba(190, 205, 255, 0.55);
+  border-radius: 40px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.creative-direction > a:hover {
+  background: rgba(65, 78, 130, 0.85);
+  border-color: rgba(210, 220, 255, 0.9);
+  transform: translateY(-2px);
+}
+
+.creative-direction > a:focus-visible {
+  outline: 2px solid #dce8ff;
+  outline-offset: 4px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .service .page-hero {
+    min-height: 280px;
+  }
+
+  .service-section {
+    margin-bottom: 40px;
+    padding: 28px 22px;
+  }
+
+  .service-section h2 {
+    font-size: 20px;
+  }
+
+  .service-section ul {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .service-section li {
+    padding: 13px 0;
+    font-size: 13px;
+  }
+
+  .creative-direction {
+    margin-top: 55px;
+    margin-bottom: 50px;
+    padding: 38px 22px;
+  }
+}
+
+@media (max-width: 420px) {
+
+  .service-section {
+    padding: 24px 17px;
+  }
+
+  .service-section h2 {
+    font-size: 18px;
+  }
+
+  .service-section > p:not(.eyebrow),
+  .creative-direction > p:not(.eyebrow) {
+    font-size: 13px;
+  }
+
+  .creative-direction {
+    padding: 32px 17px;
+  }
+}
+/* ========================================
+   SERVICES — MOONLIT FANTASY ATELIER
+======================================== */
+
+body.service::before {
+  background:
+      linear-gradient(
+          180deg,
+          rgba(3, 8, 23, 0.48),
+          rgba(3, 8, 23, 0.62)
+      ),
+      url("../images/background/service-atelier-bg.png")
+      center center / cover no-repeat;
+}

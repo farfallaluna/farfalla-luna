@@ -1,0 +1,400 @@
+
+/* ========================================
+   404 PAGE
+   farfalla_LUNA
+======================================== */
+
+/* ページ全体 */
+body.not-found {
+  min-height: 100vh;
+  margin: 0;
+  position: relative;
+  isolation: isolate;
+
+  background-color: #030817;
+  overflow-x: hidden;
+}
+
+/* 背景画像 */
+body.not-found::before {
+  content: "";
+  position: fixed;
+  inset: -3%;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+      linear-gradient(
+          rgba(3, 8, 23, 0.28),
+          rgba(3, 8, 23, 0.42)
+      ),
+      url("../images/background/404-moon-water.png")
+      center center / cover no-repeat;
+
+  transform: scale(1.04);
+  animation: moon-water-drift 18s ease-in-out infinite alternate;
+}
+
+/* 背景のゆらぎ */
+@keyframes moon-water-drift {
+  0% {
+      transform: scale(1.04) translate3d(-0.5%, 0, 0);
+  }
+
+  50% {
+      transform: scale(1.08) translate3d(0.5%, -0.5%, 0);
+  }
+
+  100% {
+      transform: scale(1.04) translate3d(0, 0.5%, 0);
+  }
+}
+
+/* メインコンテンツ */
+.not-found main {
+  min-height: 75vh;
+  display: grid;
+  place-items: center;
+  padding: 60px 24px;
+  box-sizing: border-box;
+}
+
+/* 404テキスト */
+.error-page {
+  width: 100%;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.error-page .eyebrow {
+  letter-spacing: 0.35em;
+  color: var(--blue-bright);
+}
+
+.error-page h1 {
+  font-size: clamp(22px, 3vw, 42px);
+  line-height: 1.5;
+  color: var(--blue-bright);
+  text-shadow: var(--glow);
+  white-space: nowrap;
+  letter-spacing: 0.06em;
+
+  animation: title-fade-out 2.5s ease 3s forwards;
+}
+
+/* タイトルがゆっくり消える */
+@keyframes title-fade-out {
+  from {
+      opacity: 1;
+      filter: blur(0);
+  }
+
+  to {
+      opacity: 0;
+      filter: blur(8px);
+  }
+}
+
+/* 説明文 */
+.error-page > p:not(.eyebrow) {
+  color: var(--white);
+  line-height: 2;
+}
+
+/* トップページへ戻る */
+.error-page a {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--white);
+  border-bottom: 1px solid var(--blue-bright);
+  padding-bottom: 5px;
+  transition: 0.3s ease;
+}
+
+.error-page a:hover {
+  color: var(--blue-bright);
+  text-shadow: var(--glow);
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  body.not-found::before {
+      background-position: center center;
+      animation-duration: 24s;
+  }
+
+  .error-page h1 {
+      font-size: clamp(20px, 5.5vw, 30px);
+      white-space: normal;
+  }
+
+  .not-found main {
+      min-height: 70vh;
+      padding: 40px 18px;
+  }
+}
+
+/* 動きを減らす設定 */
+@media (prefers-reduced-motion: reduce) {
+  body.not-found::before {
+      animation: none;
+  }
+
+  .error-page h1 {
+      animation: none;
+      opacity: 1;
+      filter: none;
+  }
+}
+
+/* ========================================
+   BUTTERFLY ANIMATION
+   月夜を漂う青い蝶
+======================================== */
+
+.butterfly-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.butterfly {
+  position: absolute;
+  width: 48px;
+  height: auto;
+  object-fit: contain;
+  opacity: 0;
+  filter: drop-shadow(0 0 10px rgba(100, 170, 255, 0.8));
+  will-change: transform, opacity;
+}
+
+/* 1匹目 */
+.butterfly-1 {
+  top: 65%;
+  left: -10%;
+  width: 55px;
+  animation: butterfly-fly-1 19s linear infinite;
+}
+
+/* 2匹目 */
+.butterfly-2 {
+  top: 35%;
+  left: -10%;
+  width: 38px;
+  animation: butterfly-fly-2 24s linear 5s infinite;
+}
+
+/* 3匹目 */
+.butterfly-3 {
+  top: 80%;
+  left: -10%;
+  width: 44px;
+  animation: butterfly-fly-3 22s linear 10s infinite;
+}
+
+/* 飛行ルート */
+@keyframes butterfly-fly-1 {
+  0% {
+      opacity: 0;
+      transform: translate(0, 0) rotate(-15deg) scale(.7);
+  }
+  10% {
+      opacity: .9;
+  }
+  50% {
+      transform: translate(55vw, -100px) rotate(12deg) scale(1);
+  }
+  90% {
+      opacity: .9;
+  }
+  100% {
+      opacity: 0;
+      transform: translate(115vw, -30px) rotate(-10deg) scale(.8);
+  }
+}
+
+@keyframes butterfly-fly-2 {
+  0% {
+      opacity: 0;
+      transform: translate(0, 0) rotate(15deg) scale(.7);
+  }
+  10% {
+      opacity: .75;
+  }
+  50% {
+      transform: translate(55vw, 90px) rotate(-12deg) scale(1.1);
+  }
+  90% {
+      opacity: .75;
+  }
+  100% {
+      opacity: 0;
+      transform: translate(115vw, -60px) rotate(15deg) scale(.8);
+  }
+}
+
+@keyframes butterfly-fly-3 {
+  0% {
+      opacity: 0;
+      transform: translate(0, 0) rotate(-8deg) scale(.6);
+  }
+  10% {
+      opacity: .8;
+  }
+  50% {
+      transform: translate(55vw, -70px) rotate(15deg) scale(1);
+  }
+  90% {
+      opacity: .8;
+  }
+  100% {
+      opacity: 0;
+      transform: translate(115vw, 40px) rotate(-15deg) scale(.7);
+  }
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  .butterfly {
+      width: 32px;
+  }
+
+  .butterfly-1 { width: 38px; }
+  .butterfly-2 { width: 28px; }
+  .butterfly-3 { width: 34px; }
+}
+
+/* 動きを減らす設定 */
+@media (prefers-reduced-motion: reduce) {
+  .butterfly {
+      animation: none;
+      display: none;
+  }
+}
+/* ========================================
+   CINEMATIC 404 — STORY SEQUENCE
+======================================== */
+
+/* 404タイトル */
+.error-eyebrow {
+  animation: error-eyebrow-in 1.5s ease both;
+}
+
+.error-title {
+  animation: error-title-in 2s cubic-bezier(.22, 1, .36, 1) both !important;
+  animation-delay: .5s !important;
+}
+
+/* 説明文 */
+.error-description {
+  opacity: 0;
+  animation: error-text-in 1.8s ease 1.8s forwards;
+}
+
+.error-subtext {
+  opacity: 0;
+  animation: error-text-in 1.8s ease 2.4s forwards;
+}
+
+/* 帰還リンク */
+.error-return {
+  opacity: 0;
+  animation: error-return-in 1.8s ease 3.2s forwards;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 22px 12px 26px;
+  border: 1px solid rgba(155, 190, 255, .5);
+  border-radius: 2px;
+  background: rgba(8, 20, 48, .35);
+  box-shadow: 0 0 20px rgba(100, 155, 255, .08);
+  letter-spacing: .18em;
+}
+
+.error-return:hover {
+  box-shadow:
+      0 0 20px rgba(100, 155, 255, .3),
+      0 0 45px rgba(100, 155, 255, .15);
+  background: rgba(40, 65, 120, .35);
+}
+
+.return-arrow {
+  color: var(--blue-bright);
+  transition: transform .5s ease;
+}
+
+.error-return:hover .return-arrow {
+  transform: rotate(90deg);
+}
+
+/* 登場アニメーション */
+@keyframes error-eyebrow-in {
+  from {
+      opacity: 0;
+      letter-spacing: .65em;
+      filter: blur(8px);
+  }
+  to {
+      opacity: 1;
+      letter-spacing: .35em;
+      filter: blur(0);
+  }
+}
+
+@keyframes error-title-in {
+  from {
+      opacity: 0;
+      transform: translateY(30px);
+      filter: blur(16px);
+      text-shadow: 0 0 0 transparent;
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+      text-shadow: var(--glow);
+  }
+}
+
+@keyframes error-text-in {
+  from {
+      opacity: 0;
+      transform: translateY(15px);
+      filter: blur(6px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+  }
+}
+
+@keyframes error-return-in {
+  from {
+      opacity: 0;
+      transform: translateY(18px);
+      filter: blur(8px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+  }
+}
+
+/* 動きを減らす設定 */
+@media (prefers-reduced-motion: reduce) {
+  .error-eyebrow,
+  .error-title,
+  .error-description,
+  .error-subtext,
+  .error-return {
+      animation: none !important;
+      opacity: 1;
+      transform: none;
+      filter: none;
+  }
+}

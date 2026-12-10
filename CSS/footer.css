@@ -1,0 +1,101 @@
+/* ========================================
+   FOOTER
+   farfalla_LUNA
+======================================== */
+
+.site-footer {
+    width: 100%;
+    padding: 45px 5% 20px;
+
+    background: var(--navy-950);
+    border-top: 1px solid var(--line);
+
+    text-align: center;
+}
+
+/* LOGO */
+
+.site-footer .site-logo {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+/* BRAND MESSAGE */
+
+.footer-message {
+    margin: 15px 0;
+
+    color: var(--silver);
+    font-family: var(--serif);
+    font-size: 14px;
+    letter-spacing: 0.12em;
+}
+
+/* NAVIGATION */
+
+.site-footer nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    margin: 25px 0;
+}
+
+.site-footer nav a {
+    padding: 0 18px;
+
+    color: var(--silver);
+    font-family: var(--serif);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+
+    border-right: 1px solid var(--line);
+
+    transition: 0.3s ease;
+}
+
+.site-footer nav a:last-child {
+    border-right: none;
+}
+
+.site-footer nav a:hover {
+    color: var(--blue-bright);
+    text-shadow: var(--glow);
+}
+
+/* SNS */
+
+.footer-sns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+
+    margin: 25px 0;
+}
+
+.footer-sns a {
+    color: var(--silver);
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+.footer-sns a:hover {
+    color: var(--blue-bright);
+    filter: drop-shadow(0 0 7px var(--blue));
+    transform: translateY(-3px);
+}
+
+/* COPYRIGHT */
+
+.site-footer small {
+    display: block;
+    margin-top: 25px;
+
+    color: var(--muted);
+    font-family: var(--serif);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+}

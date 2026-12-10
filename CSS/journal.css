@@ -1,0 +1,385 @@
+/* =========================
+   JOURNAL PAGE
+========================= */
+
+
+
+/* PAGE HERO */
+.journal .page-hero {
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-left: clamp(20px, 5vw, 64px);
+  padding-right: clamp(20px, 5vw, 64px);
+}
+
+.journal .page-hero > * {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+  
+  
+  /* =========================
+     JOURNAL CATEGORIES
+  ========================= */
+  
+  .journal-categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  
+    max-width: 1100px;
+    margin: 28px auto 50px;
+    padding: 0 20px;
+  }
+  
+  .journal-categories a {
+    display: inline-block;
+    padding: 9px 18px;
+  
+    color: var(--silver);
+    background: rgba(7, 19, 46, 0.45);
+  
+    border: 1px solid var(--line);
+    border-radius: 30px;
+  
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+  
+    transition:
+      color 0.3s ease,
+      background 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease;
+  }
+  
+  .journal-categories a:hover {
+    color: #ffffff;
+    background: rgba(75, 88, 145, 0.35);
+    border-color: rgba(190, 205, 255, 0.75);
+    transform: translateY(-2px);
+  }
+  
+  .journal-categories a:focus-visible {
+    outline: 2px solid #dce8ff;
+    outline-offset: 4px;
+  }
+  
+  
+  /* =========================
+     JOURNAL LIST
+  ========================= */
+  
+  .journal-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  
+  /* ARTICLE CARD */
+  .journal-list article {
+    position: relative;
+    padding: 30px;
+  
+    background: rgba(7, 19, 46, 0.55);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  
+    text-align: left;
+  
+    transition:
+      background 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+  
+  .journal-list article:hover {
+    background: rgba(19, 32, 69, 0.75);
+    border-color: rgba(190, 205, 255, 0.65);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  }
+  
+  
+  /* ARTICLE CATEGORY */
+  .journal-list article .eyebrow {
+    margin-bottom: 14px;
+  
+    color: #b9caff;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+  }
+  
+  
+  /* ARTICLE TITLE */
+  .journal-list article h2 {
+    margin-bottom: 14px;
+  
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  
+  
+  /* ARTICLE DESCRIPTION */
+  .journal-list article p:not(.eyebrow) {
+    margin-bottom: 22px;
+  
+    color: var(--silver);
+    font-size: 13px;
+    line-height: 1.9;
+  }
+  
+  
+  /* READ MORE */
+  .journal-list article a {
+    display: inline-block;
+  
+    color: #dce8ff;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+  
+    border-bottom: 1px solid rgba(190, 205, 255, 0.5);
+    padding-bottom: 5px;
+  
+    transition:
+      color 0.3s ease,
+      border-color 0.3s ease;
+  }
+  
+  .journal-list article a:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+  }
+  
+  .journal-list article a:focus-visible {
+    outline: 2px solid #dce8ff;
+    outline-offset: 4px;
+  }
+  
+  
+  /* =========================
+     RESPONSIVE
+  ========================= */
+  
+  @media (max-width: 768px) {
+  
+    .journal .page-hero {
+      min-height: 280px;
+    }
+  
+    .journal-categories {
+      gap: 9px;
+      margin: 24px auto 35px;
+      padding: 0 16px;
+    }
+  
+    .journal-categories a {
+      padding: 8px 13px;
+      font-size: 10px;
+    }
+  
+    .journal-list {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+  
+    .journal-list article {
+      padding: 24px;
+    }
+  
+    .journal-list article h2 {
+      font-size: 18px;
+    }
+  
+  }
+
+/* =========================
+   ARTICLE PAGE
+========================= */
+
+/* ARTICLE HERO */
+.article-page .article-hero {
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-left: clamp(20px, 5vw, 64px);
+  padding-right: clamp(20px, 5vw, 64px);
+}
+
+.article-page .article-hero > * {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.article-page .article-hero h1 {
+  max-width: 900px;
+  font-size: clamp(25px, 3.5vw, 38px);
+  line-height: 1.7;
+}
+
+/* ARTICLE CONTENT */
+.journal-article {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 30px 80px;
+}
+
+.article-body {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* ARTICLE SECTION */
+.article-section {
+  margin-bottom: 80px;
+  scroll-margin-top: 100px;
+}
+
+.article-section h2 {
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+
+  color: #dce8ff;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.8;
+
+  border-bottom: 1px solid var(--line);
+}
+
+.article-section p {
+  margin-bottom: 24px;
+
+  color: var(--silver);
+  font-size: 14px;
+  line-height: 2.5;
+  letter-spacing: 0.06em;
+}
+
+/* ARTICLE SIGNATURE */
+.article-section .article-signature {
+  margin-top: 50px;
+  color: #dce8ff;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  text-align: center;
+}
+
+/* BACK TO JOURNAL */
+.article-back {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto 80px;
+}
+
+.article-back a {
+  display: inline-block;
+  padding: 12px 24px;
+
+  color: var(--silver);
+  border: 1px solid var(--line);
+  border-radius: 30px;
+
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+
+  transition:
+      color 0.3s ease,
+      background 0.3s ease,
+      border-color 0.3s ease;
+}
+
+.article-back a:hover {
+  color: #ffffff;
+  background: rgba(75, 88, 145, 0.35);
+  border-color: rgba(190, 205, 255, 0.75);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .article-page .article-hero {
+      min-height: 300px;
+  }
+
+  .article-page .article-hero h1 {
+      font-size: 24px;
+  }
+
+  .journal-article {
+      padding: 30px 22px 60px;
+  }
+
+  .article-section {
+      margin-bottom: 60px;
+  }
+
+  .article-section h2 {
+      font-size: 19px;
+      margin-bottom: 24px;
+  }
+
+  .article-section p {
+      font-size: 13px;
+      line-height: 2.3;
+      margin-bottom: 20px;
+  }
+
+}
+
+@media (max-width: 420px) {
+
+  .journal-article {
+      padding-left: 18px;
+      padding-right: 18px;
+  }
+
+  .article-page .article-hero h1 {
+      font-size: 21px;
+  }
+
+}
+/* =========================
+   JOURNAL FILTER
+========================= */
+
+.journal-list article[hidden] {
+  display: none !important;
+}
+/* =========================
+   JOURNAL BACKGROUND
+========================= */
+
+.journal::before {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(3, 8, 23, 0.58),
+      rgba(3, 8, 23, 0.72)
+    ),
+    url("../images/background/journal-bg.png")
+    center center / cover no-repeat fixed;
+}

@@ -1,0 +1,387 @@
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+/* PAGE HERO */
+.contact .page-hero {
+    min-height: 340px;
+  }
+  
+  
+  /* =========================
+     CONTACT FORM
+  ========================= */
+  
+  .contact-form {
+    width: 100%;
+    max-width: 760px;
+    margin: 30px auto;
+    text-align: left;
+  }
+  
+  
+  /* FORM GROUP */
+  .contact-form .form-group {
+    margin: 0 0 28px;
+  }
+  
+  
+  /* LABEL */
+  .contact-form label,
+  .contact-form legend {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--silver);
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    line-height: 1.7;
+  }
+  
+  
+  /* TEXT INPUT / SELECT / TEXTAREA */
+  .contact-form input:not([type="radio"]):not([type="checkbox"]),
+  .contact-form textarea,
+  .contact-form select {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+  
+    background: rgba(7, 19, 46, 0.85);
+    color: #ffffff;
+  
+    border: 1px solid var(--line);
+    border-radius: 4px;
+  
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+  
+    outline: none;
+    transition:
+      border-color 0.3s ease,
+      background 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+  
+  
+  /* PLACEHOLDER */
+  .contact-form input::placeholder,
+  .contact-form textarea::placeholder {
+    color: rgba(220, 232, 255, 0.4);
+  }
+  
+  
+  /* FOCUS */
+  .contact-form input:focus,
+  .contact-form textarea:focus,
+  .contact-form select:focus {
+    border-color: rgba(190, 205, 255, 0.85);
+    background: rgba(15, 29, 62, 0.95);
+    box-shadow: 0 0 12px rgba(150, 175, 255, 0.12);
+  }
+  
+  
+  /* TEXTAREA */
+  .contact-form textarea {
+    min-height: 180px;
+    resize: vertical;
+  }
+  
+  
+  /* =========================
+     RADIO / CHECKBOX
+  ========================= */
+  
+  .contact-form fieldset {
+    min-width: 0;
+    padding: 0;
+    border: none;
+  }
+  
+  .contact-form fieldset label,
+  .contact-form .privacy-agreement label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  
+    margin: 12px 0;
+    color: var(--silver);
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  
+  /* RADIO / CHECKBOX INPUT */
+  .contact-form input[type="radio"],
+  .contact-form input[type="checkbox"] {
+    flex: 0 0 auto;
+    width: 17px;
+    height: 17px;
+    margin: 0;
+  
+    accent-color: #aebeff;
+    cursor: pointer;
+  }
+  
+  
+  /* PRIVACY AGREEMENT */
+  .contact-form .privacy-agreement {
+    margin-top: 35px;
+  }
+  
+  .contact-form .privacy-agreement label {
+    align-items: flex-start;
+    line-height: 1.7;
+  }
+  
+  
+  /* =========================
+     SUBMIT BUTTON
+  ========================= */
+  
+  .contact-form button {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+  
+    margin: 35px auto 0;
+    padding: 16px 24px;
+  
+    color: #ffffff;
+    background: rgba(35, 48, 91, 0.8);
+  
+    border: 1px solid rgba(190, 205, 255, 0.55);
+    border-radius: 50px;
+  
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+  
+    cursor: pointer;
+  
+    transition:
+      background 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+  
+  .contact-form button:hover {
+    background: rgba(65, 78, 130, 0.9);
+    border-color: rgba(210, 220, 255, 0.9);
+    box-shadow: 0 0 18px rgba(150, 175, 255, 0.15);
+    transform: translateY(-2px);
+  }
+  
+  .contact-form button:focus-visible {
+    outline: 2px solid #dce8ff;
+    outline-offset: 4px;
+  }
+  
+  
+  /* =========================
+     OTHER CONTACT
+  ========================= */
+  
+  .contact .section {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  
+  /* =========================
+     RESPONSIVE
+  ========================= */
+  
+  @media (max-width: 768px) {
+  
+    .contact .page-hero {
+      min-height: 280px;
+    }
+  
+    .contact-form {
+      margin: 24px auto;
+    }
+  
+    .contact-form .form-group {
+      margin-bottom: 24px;
+    }
+  
+    .contact-form input:not([type="radio"]):not([type="checkbox"]),
+    .contact-form textarea,
+    .contact-form select {
+      padding: 13px;
+      font-size: 16px;
+    }
+  
+    .contact-form button {
+      max-width: 100%;
+    }
+  
+  }
+  /* =========================
+   SOCIAL LINKS
+========================= */
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 36px;
+
+  margin: 35px auto 20px;
+}
+
+.social-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  min-width: 90px;
+  padding: 18px 14px;
+
+  color: var(--silver);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease,
+    text-shadow 0.3s ease;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  color: #dce8ff;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+
+  font-size: 25px;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.note-icon {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.social-item:hover {
+  color: #ffffff;
+  transform: translateY(-4px);
+  text-shadow: 0 0 12px rgba(150, 175, 255, 0.35);
+}
+
+.social-item:hover .social-icon {
+  background: rgba(75, 88, 145, 0.2);
+  border-color: rgba(190, 205, 255, 0.8);
+  box-shadow: 0 0 18px rgba(150, 175, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .social-links {
+    gap: 12px;
+  }
+
+  .social-item {
+    min-width: 72px;
+    padding: 14px 8px;
+  }
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+  }
+}
+/* =========================
+   CONTACT HERO
+========================= */
+
+.contact .page-hero {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+  padding: 80px 24px;
+}
+
+.contact .page-hero > * {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact .page-hero h1 {
+  font-size: clamp(30px, 4.5vw, 52px);
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+}
+
+.contact .page-hero p:not(.eyebrow) {
+  color: var(--silver);
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+@media (max-width: 768px) {
+  .contact .page-hero {
+      min-height: 320px;
+      padding: 64px 22px;
+      gap: 13px;
+  }
+
+  .contact .page-hero h1 {
+      font-size: clamp(26px, 7vw, 36px);
+  }
+
+  .contact .page-hero p:not(.eyebrow) {
+      font-size: 13px;
+  }
+}
+/* CONTACTページではヘッダーの相談ボタンを非表示 */
+.contact .site-header .header-cta {
+  display: none;
+}
+/* =========================
+   FORM STATUS
+========================= */
+
+.contact-form .form-status {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+}
+/* =========================
+   CONTACT PAGE BACKGROUND
+   LUNAR RECEPTION
+========================= */
+
+.contact::before {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(3, 8, 23, 0.58),
+      rgba(3, 8, 23, 0.76)
+    ),
+    url("../images/background/contact-studio-bg.png")
+    center center / cover no-repeat fixed;
+}

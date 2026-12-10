@@ -1,0 +1,119 @@
+/* ========================================
+   HEADER
+   farfalla_LUNA
+======================================== */
+
+.site-header {
+    width: 100%;
+    min-height: 76px;
+    padding: 10px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    position: relative;
+    z-index: 1000;
+
+    background: rgba(3, 8, 23, 0.96);
+    border-bottom: 1px solid var(--line);
+}
+
+/* LOGO */
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--white);
+    font-family: var(--serif);
+    font-size: 25px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+}
+
+.site-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.site-logo small {
+    display: block;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 9px;
+    letter-spacing: 0.3em;
+}
+
+/* NAVIGATION */
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.site-header nav a {
+    position: relative;
+
+    color: var(--silver);
+    font-family: var(--serif);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+
+    transition: color 0.3s ease;
+}
+
+.site-header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--blue-bright);
+    box-shadow: var(--glow);
+
+    transition: width 0.3s ease;
+}
+
+.site-header nav a:hover {
+    color: var(--blue-bright);
+    text-shadow: var(--glow);
+}
+
+.site-header nav a:hover::after {
+    width: 100%;
+}
+
+/* CONTACT BUTTON */
+
+.header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 20px;
+
+    color: var(--white);
+    font-family: var(--sans);
+    font-size: 12px;
+
+    border: 1px solid var(--blue);
+    background: rgba(30, 54, 105, 0.4);
+
+    box-shadow: var(--glow);
+
+    transition: 0.3s ease;
+}
+
+.header-cta:hover {
+    color: var(--white);
+    background: rgba(100, 140, 220, 0.3);
+    transform: translateY(-2px);
+}

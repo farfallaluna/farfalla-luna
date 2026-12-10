@@ -1,0 +1,391 @@
+
+/* =========================
+   PRICE PAGE
+========================= */
+
+/* PAGE HERO */
+.price .page-hero {
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+  
+  /* =========================
+     PRICE SECTIONS
+  ========================= */
+  
+  .price .section {
+    width: 100%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+  
+  .price .section > .eyebrow,
+  .price .section > h2 {
+    text-align: center;
+  }
+  
+  /* SECTION TITLE */
+  .price .section > h2 {
+    margin-bottom: 32px;
+  }
+  
+  /* =========================
+     PRICE CATEGORY
+  ========================= */
+  
+  .price-section {
+    margin-bottom: 70px;
+    padding: 35px 40px;
+    background: rgba(7, 19, 46, 0.42);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  
+  /* PRICE LIST */
+  .price-section ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 40px;
+    margin: 18px 0 0;
+    padding: 0;
+    color: var(--muted);
+    list-style: none;
+  }
+  
+  /* PRICE ITEM */
+  .price-section li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-width: 0;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  
+  /* PRICE TEXT */
+  .price-section li span {
+    color: var(--silver);
+  }
+  
+  /* PRICE VALUE */
+  .price-section li strong {
+    flex: 0 0 auto;
+    color: #dce8ff;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: right;
+  }
+  
+  /* =========================
+     PRICE NOTES
+  ========================= */
+  
+  .price-notes {
+    max-width: 900px;
+    margin: 60px auto 40px;
+    padding: 35px 40px;
+    background: rgba(7, 19, 46, 0.35);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  
+  .price-notes ul {
+    margin: 20px 0;
+    padding-left: 1.5em;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2.2;
+  }
+  
+  .price-notes p {
+    color: var(--silver);
+    font-size: 13px;
+    line-height: 2;
+  }
+  
+  /* =========================
+     CONTACT LINK
+  ========================= */
+  
+  .price a {
+    transition:
+      color 0.3s ease,
+      border-color 0.3s ease,
+      background 0.3s ease;
+  }
+  
+  .price a:focus-visible {
+    outline: 2px solid #dce8ff;
+    outline-offset: 4px;
+  }
+  
+  /* =========================
+     RESPONSIVE
+  ========================= */
+  
+  @media (max-width: 768px) {
+    .price .page-hero {
+      min-height: 280px;
+    }
+  
+    .price-section {
+      margin-bottom: 40px;
+      padding: 26px 22px;
+    }
+  
+    .price-section ul {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  
+    .price-section li {
+      padding: 15px 0;
+      font-size: 13px;
+    }
+  
+    .price-section li strong {
+      font-size: 12px;
+    }
+  
+    .price-notes {
+      margin: 40px auto 30px;
+      padding: 26px 22px;
+    }
+  }
+  
+  @media (max-width: 420px) {
+    .price-section {
+      padding: 22px 16px;
+    }
+  
+    .price-section li {
+      gap: 10px;
+      font-size: 12px;
+    }
+  
+    .price-section li strong {
+      font-size: 11px;
+    }
+  
+    .price-notes {
+      padding: 22px 16px;
+    }
+  }
+/* PRICE PAGE HERO — CENTER */
+.price .page-hero {
+  text-align: center;
+}
+
+.price .page-hero > * {
+  margin-left: auto;
+  margin-right: auto;
+}
+/* PRICE HERO — CONTENT WIDTH */
+.price .page-hero {
+  padding-left: clamp(20px, 5vw, 64px);
+  padding-right: clamp(20px, 5vw, 64px);
+}
+
+/* =========================
+   PAYMENT
+========================= */
+
+.price-payment {
+  max-width: 900px;
+  margin: 60px auto 40px;
+  padding: 35px 40px;
+  background: rgba(7, 19, 46, 0.35);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.price-payment h3 {
+  margin-top: 32px;
+  margin-bottom: 12px;
+  color: var(--silver);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.price-payment ul {
+  margin: 20px 0;
+  padding-left: 1.5em;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.price-payment p:not(.eyebrow) {
+  color: var(--silver);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .price-payment {
+      margin: 40px auto 30px;
+      padding: 26px 22px;
+  }
+}
+
+@media (max-width: 420px) {
+  .price-payment {
+      padding: 22px 16px;
+  }
+}
+/* =========================
+   LUNAR COLLECTION
+========================= */
+
+.price .lunar-collection {
+  position: relative;
+  padding: clamp(30px, 5vw, 56px);
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(89, 104, 170, 0.18),
+      transparent 65%
+    ),
+    rgba(7, 19, 46, 0.62);
+  border: 1px solid rgba(160, 157, 220, 0.3);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+}
+
+/* COLLECTION LABEL */
+.price .lunar-collection > .eyebrow {
+  margin-bottom: 12px;
+  color: #b9a8e8;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+}
+
+/* MAIN TITLE */
+.price .lunar-collection > h2 {
+  margin-bottom: 24px;
+  color: #e7e2fa;
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: 0.08em;
+}
+
+/* INTRODUCTION */
+.price .lunar-collection > p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+/* PLAN TITLE */
+.price .lunar-collection > h3 {
+  margin-top: 42px;
+  margin-bottom: 12px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(160, 157, 220, 0.22);
+  color: #e1d7ff;
+  font-family: var(--serif);
+  font-size: clamp(19px, 2.5vw, 24px);
+  letter-spacing: 0.12em;
+  font-weight: 500;
+}
+
+/* PLAN DESCRIPTION */
+.price .lunar-collection > h3 + p {
+  margin-bottom: 8px;
+  color: #d7c7ff;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+}
+
+/* PLAN DETAILS */
+.price .lunar-collection > p + p {
+  margin-top: 8px;
+}
+
+/* PLAN PRICE LIST */
+.price .lunar-collection ul {
+  display: block;
+  margin: 18px 0 0;
+  padding: 14px 22px;
+  background: rgba(3, 8, 23, 0.3);
+  border: 1px solid rgba(160, 157, 220, 0.15);
+  border-radius: 4px;
+}
+
+/* PLAN PRICE ITEM */
+.price .lunar-collection li {
+  justify-content: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(160, 157, 220, 0.13);
+  color: var(--silver);
+  font-size: 13px;
+}
+
+/* LAST ITEM */
+.price .lunar-collection li:last-child {
+  border-bottom: none;
+}
+
+/* CONTRACT NOTES */
+.price .lunar-collection > p:last-child {
+  margin-top: 32px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(160, 157, 220, 0.22);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2.2;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .price .lunar-collection {
+    padding: 28px 22px;
+  }
+
+  .price .lunar-collection > h3 {
+    margin-top: 32px;
+    padding-top: 24px;
+  }
+
+  .price .lunar-collection ul {
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .price .lunar-collection {
+    padding: 24px 16px;
+  }
+
+  .price .lunar-collection > p {
+    font-size: 12px;
+  }
+
+  .price .lunar-collection li {
+    font-size: 12px;
+  }
+}
+/* =========================
+   PRICE PAGE BACKGROUND
+   LUNAR ATELIER
+========================= */
+
+.price::before {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(3, 8, 23, 0.58),
+      rgba(3, 8, 23, 0.76)
+    ),
+    url("../images/background/price-atelier-bg.png")
+    center center / cover no-repeat;
+}
