@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="farfalla_LUNAへの制作依頼、お見積もり、ご相談はこちら。"
+  >
+
+  <meta name="theme-color" content="#07132E">
+
+  <title>CONTACT | farfalla_LUNA</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../CSS/reset.css">
+  <link rel="stylesheet" href="../CSS/variables.css">
+  <link rel="stylesheet" href="../CSS/common.css">
+  <link rel="stylesheet" href="../CSS/contact.css">
+  <link rel="stylesheet" href="../CSS/animation.css">
+  <link rel="stylesheet" href="../CSS/responsive.css">
+</head>
+
+<body class="contact">
+
+  <!-- BGM -->
+  <audio
+    id="site-bgm"
+    src="../audio/月下、境界にて.mp3"
+    loop
+    preload="metadata">
+  </audio>
+
+  <!-- SOUND CONTROL -->
+  <button
+    type="button"
+    class="sound-toggle"
+    id="sound-toggle"
+    aria-label="BGMを再生"
+    aria-pressed="false"
+  >
+    <span id="sound-icon" aria-hidden="true">♪</span>
+    <span id="sound-label">SOUND OFF</span>
+  </button>
+
+  <!-- SKIP LINK -->
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a
+  class="site-logo"
+  href="index.html"
+  aria-label="farfalla_LUNA HOME"
+>
+  <img
+    src="../images/logo/farfalla-luna-logo.png"
+    alt="farfalla_LUNA"
+    class="site-logo-image"
+  >
+  <span class="site-logo-text">
+    farfalla_LUNA
+    <small>CREATIVE STUDIO</small>
+  </span>
+   </a>
+
+    <nav aria-label="メインナビゲーション">
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICES</a>
+      <a href="works.html">WORKS</a>
+      <a href="price.html">PRICE</a>
+      <a href="journal.html">JOURNAL</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <a class="header-cta" href="contact.html">
+      制作を相談する
+    </a>
+
+  </header>
+
+  <!-- MAIN -->
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <p class="eyebrow">CONTACT</p>
+
+      <h1>Let’s Create Something Together.</h1>
+
+      <p>想いを、かたちにするお手伝いを。</p>
+
+      <p>
+        Web Design・Illustration・Brandingなど、
+        制作のご依頼やお見積もり、ご相談を承っております。
+      </p>
+      <p>
+        まだ具体的なイメージが決まっていなくても大丈夫です。
+        あなたの想いや課題を伺いながら、
+        一緒に最適な表現を見つけていきます。
+      </p>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section">
+
+      <h2>お問い合わせフォーム</h2>
+
+      <!--
+        フォーム送信先は後工程で設定。
+        現在は送信機能が未実装です。
+      -->
+
+      <form
+        class="contact-form"
+        action="#"
+        method="post"
+      >
+
+        <!-- NAME -->
+        <div class="form-group">
+          <label for="name">
+            お名前・活動名 *
+          </label>
+
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <!-- EMAIL -->
+        <div class="form-group">
+          <label for="email">
+            メールアドレス *
+          </label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <!-- CLIENT TYPE -->
+        <fieldset class="form-group">
+
+          <legend>ご依頼者区分 *</legend>
+
+          <label>
+            <input
+              type="radio"
+              name="client_type"
+              value="individual"
+              required
+            >
+            個人
+          </label>
+
+          <label>
+            <input
+              type="radio"
+              name="client_type"
+              value="company"
+            >
+            法人
+          </label>
+
+        </fieldset>
+
+        <!-- SERVICE -->
+        <fieldset class="form-group">
+
+          <legend>ご希望のサービス</legend>
+
+          <label>
+            <input
+              type="checkbox"
+              name="service"
+              value="web"
+            >
+            Web Design &amp; Development
+          </label>
+
+          <label>
+            <input
+              type="checkbox"
+              name="service"
+              value="illustration"
+            >
+            Illustration &amp; Concept Art
+          </label>
+
+          <label>
+            <input
+              type="checkbox"
+              name="service"
+              value="branding"
+            >
+            Branding &amp; Visual Design
+          </label>
+
+          <label>
+            <input
+              type="checkbox"
+              name="service"
+              value="digital"
+            >
+            SNS &amp; Digital Creative
+          </label>
+
+        </fieldset>
+
+        <!-- BUDGET -->
+        <div class="form-group">
+          <label for="budget">
+            ご予算（任意）
+          </label>
+
+          <input
+            id="budget"
+            name="budget"
+            type="text"
+            placeholder="例：50,000円〜100,000円"
+          >
+        </div>
+
+        <!-- DEADLINE -->
+        <div class="form-group">
+          <label for="deadline">
+            ご希望納期（任意）
+          </label>
+
+          <input
+            id="deadline"
+            name="deadline"
+            type="text"
+            placeholder="例：2026年12月末"
+          >
+        </div>
+
+        <!-- REFERENCE -->
+        <div class="form-group">
+          <label for="reference">
+            参考URL（任意）
+          </label>
+
+          <input
+            id="reference"
+            name="reference"
+            type="url"
+            placeholder="https://"
+          >
+        </div>
+
+        <!-- MESSAGE -->
+        <div class="form-group">
+          <label for="message">
+            お問い合わせ詳細 *
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="7"
+            required
+            placeholder="ご相談内容やご希望などをご記入ください。"
+          ></textarea>
+        </div>
+
+        <!-- PRIVACY -->
+        <div class="form-group privacy-agreement">
+
+          <label>
+            <input
+              type="checkbox"
+              name="privacy"
+              value="agreed"
+              required
+            >
+
+            個人情報の取り扱いに同意します
+          </label>
+
+          <!-- プライバシーポリシーのリンクは後工程で追加 -->
+
+        </div>
+
+        <!-- SUBMIT -->
+        <button type="submit">
+          Send Message
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- OTHER CONTACT -->
+    <section class="section">
+
+      <h2>Other Contact</h2>
+
+      <p>
+        フォームのほか、SNSのDMからも
+        ご相談いただけます。
+      </p>
+
+      <div class="social-links" aria-label="SNS">
+
+        <!-- Instagram -->
+        <a
+          class="social-item"
+          href="https://www.instagram.com/far_fallaluna?knvt=a3NyM3dxMGo2aGJn&utm_source=qr"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram（新しいタブで開く）"
+        >
+          <span class="social-icon" aria-hidden="true">◎</span>
+          <span>Instagram</span>
+        </a>
+      
+        <!-- X -->
+        <a
+          class="social-item"
+          href="https://x.com/farfalla_lu_na?s=11"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="X（新しいタブで開く）"
+        >
+          <span class="social-icon" aria-hidden="true">𝕏</span>
+          <span>X</span>
+        </a>
+      
+        <!-- YouTube -->
+        <a
+          class="social-item"
+          href="https://youtube.com/@farfallaluna?si=l0aSd2SlFKJyt_0K"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="YouTube（新しいタブで開く）"
+        >
+          <span class="social-icon" aria-hidden="true">▶</span>
+          <span>YouTube</span>
+        </a>
+      
+        <!-- note -->
+        <a
+          class="social-item"
+          href="https://note.com/farfalla_luna"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="note（新しいタブで開く）"
+        >
+          <span class="social-icon note-icon" aria-hidden="true">n</span>
+          <span>note</span>
+        </a>
+      
+      </div>
+      
+      
+      </div>      
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a href="index.html">farfalla_LUNA</a>
+
+    <p>Create the Invisible. Make it Real.</p>
+
+    <nav aria-label="フッターナビゲーション">
+
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICES</a>
+      <a href="works.html">WORKS</a>
+      <a href="price.html">PRICE</a>
+      <a href="journal.html">JOURNAL</a>
+      <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <small>
+      © 2026 farfalla_LUNA. All Rights Reserved.
+    </small>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/audio.js" defer></script>
+  <script src="../js/form.js" defer></script>
+
+</body>
+</html>

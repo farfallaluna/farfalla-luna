@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="farfalla_LUNAの制作実績とプロジェクトの背景・コンセプト・制作プロセス。">
+  <meta name="theme-color" content="#07132E">
+
+  <title>WORKS | farfalla_LUNA</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../CSS/reset.css">
+  <link rel="stylesheet" href="../CSS/variables.css">
+  <link rel="stylesheet" href="../CSS/common.css">
+  <link rel="stylesheet" href="../CSS/works.css">
+  <link rel="stylesheet" href="../CSS/animation.css">
+  <link rel="stylesheet" href="../CSS/responsive.css">
+</head>
+
+<body class="works">
+
+  <!-- BGM -->
+  <audio
+    id="site-bgm"
+    src="../audio/月下、境界にて.mp3"
+    loop
+    preload="metadata">
+  </audio>
+
+  <!-- SOUND CONTROL -->
+  <button
+    type="button"
+    class="sound-toggle"
+    id="sound-toggle"
+    aria-label="BGMを再生"
+    aria-pressed="false">
+    <span id="sound-icon" aria-hidden="true">♪</span>
+    <span id="sound-label">SOUND OFF</span>
+  </button>
+
+  <!-- SKIP LINK -->
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a
+    class="site-logo"
+    href="index.html"
+    aria-label="farfalla_LUNA HOME"
+  >
+    <img
+      src="../images/logo/farfalla-luna-logo.png"
+      alt="farfalla_LUNA"
+      class="site-logo-image"
+    >
+    <span class="site-logo-text">
+      farfalla_LUNA
+      <small>CREATIVE STUDIO</small>
+    </span>
+  </a>
+
+    <nav aria-label="メインナビゲーション">
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICES</a>
+      <a href="works.html" aria-current="page">WORKS</a>
+      <a href="price.html">PRICE</a>
+      <a href="journal.html">JOURNAL</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <a class="header-cta" href="contact.html">
+      制作を相談する
+    </a>
+
+  </header>
+
+  <!-- MAIN -->
+  <main id="main">
+
+  
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <p class="eyebrow" data-scroll="fade">
+    WORKS
+  </p>
+
+  <h1 data-scroll="up" data-delay="1">
+    Selected Works
+  </h1>
+
+  <p data-scroll="fade" data-delay="2">
+    Ideas become experiences.
+  </p>
+
+  <p data-scroll="fade" data-delay="3">
+    思考と表現を、現実のクリエイティブへ。
+  </p>
+</section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="section works-intro">
+      <p>こちらのページでは、制作実績をご紹介します。</p>
+
+      <p>
+        完成したビジュアルだけでなく、
+        制作の背景、目的、コンセプト、設計意図、
+      </p>
+      <p>
+        制作プロセスにも目を向けてご覧ください。
+      </p>
+    </section>
+
+    
+
+<!-- CATEGORY FILTER -->
+<nav class="works-filter" aria-label="制作実績カテゴリー">
+  <a href="#all" data-filter="all" class="is-active" aria-pressed="true">All</a>
+  <a href="#web-design" data-filter="web-design" aria-pressed="false">Web Design</a>
+  <a href="#illustration" data-filter="illustration" aria-pressed="false">Illustration</a>
+  <a href="#branding" data-filter="branding" aria-pressed="false">Branding</a>
+  <a href="#digital-creative" data-filter="digital-creative" aria-pressed="false">Digital Creative</a>
+</nav>
+
+
+
+   
+   
+<!-- WORKS GALLERY -->
+<section
+class="works-gallery"
+id="all"
+aria-label="制作実績一覧">
+
+<article class="work-project" id="project-01" data-category="web-design branding">
+  <h2>Project 01 — Web / Branding</h2>
+  <p>プロジェクト概要・制作背景。</p>
+  <a href="project-01.html">VIEW PROJECT ↗</a>
+</article>
+
+<article class="work-project" id="project-02" data-category="illustration">
+  <h2>Project 02 — Illustration</h2>
+  <p>プロジェクト概要・制作背景。</p>
+  <a href="project-02.html">VIEW PROJECT ↗</a>
+</article>
+
+<article class="work-project" id="project-03" data-category="branding illustration">
+  <h2>Project 03 — Visual Design</h2>
+  <p>プロジェクト概要・制作背景。</p>
+  <a href="project-03.html">VIEW PROJECT ↗</a>
+</article>
+
+<article class="work-project" id="project-04" data-category="digital-creative">
+  <h2>Project 04 — Digital Creative</h2>
+  <p>プロジェクト概要・制作背景。</p>
+  <a href="project-04.html">VIEW PROJECT ↗</a>
+</article>
+
+</section>
+
+
+
+    <!-- PROJECT DETAIL TEMPLATE -->
+    <section class="section project-detail-template">
+
+      <p class="eyebrow">PROJECT ARCHIVE</p>
+      <h2>Project Detail Template</h2>
+
+      <div class="project-detail-item">
+        <h3>Overview</h3>
+        <p>プロジェクトの概要・制作背景。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Purpose</h3>
+        <p>制作の目的と解決したい課題。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Concept</h3>
+        <p>コンセプトやデザインの方向性。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Creative Process</h3>
+        <p>企画・設計・デザイン・制作の流れ。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Scope of Work</h3>
+        <p>担当した業務範囲。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Tools &amp; Technologies</h3>
+        <p>使用ツール・技術。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Deliverables</h3>
+        <p>制作物・納品内容。</p>
+      </div>
+
+      <div class="project-detail-item">
+        <h3>Reflection</h3>
+        <p>制作を通じて得られた気づきや改善点。</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a href="index.html">farfalla_LUNA</a>
+
+    <p>Create the Invisible. Make it Real.</p>
+
+    <nav aria-label="フッターナビゲーション">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICES</a>
+      <a href="works.html">WORKS</a>
+      <a href="price.html">PRICE</a>
+      <a href="journal.html">JOURNAL</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <small>©　2026 farfalla_LUNA. All Rights Reserved.</small>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/audio.js" defer></script>
+  <script src="../js/works-leaves.js" defer></script>
+  <script src="../js/works-filter.js" defer></script>
+
+</body>
+</html>

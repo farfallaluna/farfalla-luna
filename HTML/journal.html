@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Webデザイン、UI/UX、イラスト、ブランディング、制作の考え方を発信。"
+  >
+
+  <meta name="theme-color" content="#07132E">
+
+  <title>JOURNAL | farfalla_LUNA</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../CSS/reset.css">
+  <link rel="stylesheet" href="../CSS/variables.css">
+  <link rel="stylesheet" href="../CSS/common.css">
+  <link rel="stylesheet" href="../CSS/journal.css">
+  <link rel="stylesheet" href="../CSS/animation.css">
+  <link rel="stylesheet" href="../CSS/responsive.css">
+</head>
+
+<body class="journal">
+
+  <!-- BGM -->
+  <audio
+    id="site-bgm"
+    src="../audio/月下、境界にて.mp3"
+    loop
+    preload="metadata">
+  </audio>
+
+  <!-- SOUND CONTROL -->
+  <button
+    type="button"
+    class="sound-toggle"
+    id="sound-toggle"
+    aria-label="BGMを再生"
+    aria-pressed="false"
+  >
+    <span id="sound-icon" aria-hidden="true">♪</span>
+    <span id="sound-label">SOUND OFF</span>
+  </button>
+
+  <!-- SKIP LINK -->
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a
+  class="site-logo"
+  href="index.html"
+  aria-label="farfalla_LUNA HOME"
+>
+  <img
+    src="../images/logo/farfalla-luna-logo.png"
+    alt="farfalla_LUNA"
+    class="site-logo-image"
+  >
+  <span class="site-logo-text">
+    farfalla_LUNA
+    <small>CREATIVE STUDIO</small>
+  </span>
+</a>
+
+    <nav aria-label="メインナビゲーション">
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICES</a>
+      <a href="works.html">WORKS</a>
+      <a href="price.html">PRICE</a>
+      <a href="journal.html" aria-current="page">JOURNAL</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <a class="header-cta" href="contact.html">
+      制作を相談する
+    </a>
+
+  </header>
+
+
+  <!-- MAIN -->
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+
+      <p class="eyebrow" data-scroll="fade">JOURNAL</p>
+
+      <h1 data-scroll="up" data-delay="1">
+        Ideas, Design &amp; Creation
+      </h1>
+      
+      <p data-scroll="fade" data-delay="2">
+        思考を記録し、知識を共有し、可能性を広げる。
+      </p>
+      
+      <p data-scroll="fade" data-delay="3">
+        Web制作、デザイン、イラスト、ブランディング。
+        日々の制作や研究を通じて得た知識、考え方、アイデアを発信します。
+      </p>
+
+    </section>
+
+
+<!-- JOURNAL CATEGORIES -->
+<nav
+  class="journal-categories"
+  aria-label="記事カテゴリー"
+>
+  <a href="#all" data-filter="all" data-scroll="up" class="is-active" aria-pressed="true">All</a>
+  <a href="#web-design" data-filter="web-design" data-scroll="up">Web Design</a>
+  <a href="#ui-ux" data-filter="ui-ux" data-scroll="up" data-delay="1">UI / UX</a>
+  <a href="#illustration" data-filter="illustration" data-scroll="up" data-delay="2">Illustration</a>
+  <a href="#branding" data-filter="branding" data-scroll="up" data-delay="3">Branding</a>
+  <a href="#creative-process" data-filter="creative-process" data-scroll="up">Creative Process</a>
+  <a href="#thoughts" data-filter="thoughts" data-scroll="up" data-delay="1">Thoughts</a>
+</nav>
+
+
+    <!-- JOURNAL LIST -->
+    <section
+      class="section journal-list"
+      aria-label="記事一覧"
+    >
+    <p id="journal-empty" hidden role="status">
+      該当記事はありません。
+    </p>
+    
+
+    <article id="web-design" data-category="web-design" data-scroll="up">
+        <p class="eyebrow">WEB DESIGN</p>
+
+        <h2>Web Design — 境界の向こうに、まだかつてない体験を。</h2>
+
+        <p>
+          Webデザインは、画面を美しく整えるだけのものではない。
+
+          情報と人、機能と感情、現実と世界観。それぞれの境界をつなぎ、目に見えない価値をひとつの体験へと変えていく。
+          
+          見た目の美しさだけでなく、使いやすさや伝わり方、その先に生まれる感情まで。
+          
+          私が考えるWebデザインと、体験を創り出すということ。
+        </p>
+
+        <a href="article-01.html">記事を読む</a>
+      </article>
+
+
+      <article id="illustration" data-category="illustration" data-scroll="up" data-delay="1">
+
+        <p class="eyebrow">ILLUSTRATION</p>
+
+        <h2>Illustration — 境界の向こうに、まだ見えない世界を。</h2>
+
+        <p>
+          イラストレーションは、目に見えるものを描くだけではない。
+
+          言葉にならない感情や、心の奥にある想像、まだ誰も見たことのない世界に形を与えていくこと。
+          
+          現実と幻想、感情と形、個性と世界観。その境界を行き来しながら、一枚の絵に新しい意味や物語を宿していく。
+          
+          私が考えるイラストレーションと、見えないものを描くということ。
+        </p>
+
+        <a href="article-02.html">記事を読む</a>
+      </article>
+
+
+      <article id="branding" data-category="branding" data-scroll="up" data-delay="2">
+        <p class="eyebrow">BRANDING</p>
+
+        <h2>Branding — 境界の向こうに、まだ知らない価値を。</h2>
+
+        <p>
+          ブランディングとは、ロゴやデザインを整えることだけではない。
+
+          ブランドが持つ思想や価値観、その存在する理由を見つめ、まだ形になっていない本質に輪郭を与えていくこと。
+          
+          個性と共感、普遍性と変化。相反するもののあいだにある価値を見つけながら、そのブランドらしさを育てていく。
+          
+          私が考えるブランディングと、その可能性について。
+        </p>
+
+        <a href="article-03.html">記事を読む</a>
+      </article>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a href="index.html">farfalla_LUNA</a>
+
+    <p>Create the Invisible. Make it Real.</p>
+
+    <nav aria-label="フッターナビゲーション">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICES</a>
+      <a href="works.html">WORKS</a>
+      <a href="price.html">PRICE</a>
+      <a href="journal.html">JOURNAL</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <small>
+      © 2026 farfalla_LUNA. All Rights Reserved.
+    </small>
+
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/audio.js" defer></script>
+  <script src="../js/journal-filter.js" defer></script>
+
+</body>
+</html>
