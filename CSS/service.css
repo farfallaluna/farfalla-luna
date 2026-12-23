@@ -217,6 +217,6 @@ body.service::before {
           rgba(3, 8, 23, 0.48),
           rgba(3, 8, 23, 0.62)
       ),
-      url("../images/background/service-atelier-bg.png")
+      url("../images/background/service-atelier-bg.webp")
       center center / cover no-repeat;
 }

@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
         butterfly.setAttribute("aria-hidden", "true");
 
         const image = document.createElement("img");
-        image.src = "../images/cursor-butterfly.png";
+        image.src = "../images/cursor-butterfly.webp";
         image.alt = "";
         image.draggable = false;
 

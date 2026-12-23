@@ -403,7 +403,7 @@
           rgba(3, 8, 23, 0.35),
           rgba(3, 8, 23, 0.55)
       ),
-      url("../images/background/boundary-tree.png")
+      url("../images/background/boundary-tree.webp")
       center center / cover no-repeat fixed;
 }
 /* =========================
@@ -482,7 +482,7 @@
           rgba(3, 8, 23, 0.08),
           rgba(3, 8, 23, 0.82)
       ),
-      url("../images/icons/project-01-web-branding.png")
+      url("../images/icons/project-01-web-branding.webp")
       center center / cover no-repeat;
 }
 #project-02 {
@@ -492,7 +492,7 @@
           rgba(3, 8, 23, 0.08),
           rgba(3, 8, 23, 0.82)
       ),
-      url("../images/icons/project-02-illustration.png")
+      url("../images/icons/project-02-illustration.webp")
       center center / cover no-repeat;
 }
 /* PROJECT 04 — DIGITAL CREATIVE */
@@ -504,7 +504,7 @@
           rgba(3, 8, 23, 0.08),
           rgba(3, 8, 23, 0.82)
       ),
-      url("../images/icons/project-04-digital-creative.png")
+      url("../images/icons/project-04-digital-creative.webp")
       center center / cover no-repeat;
 }
 /* PROJECT 03 — VISUAL DESIGN */
@@ -516,6 +516,6 @@
           rgba(3, 8, 23, 0.08),
           rgba(3, 8, 23, 0.82)
       ),
-      url("../images/icons/project-03-visual-design.png")
+      url("../images/icons/project-03-visual-design.webp")
       center center / cover no-repeat;
 }

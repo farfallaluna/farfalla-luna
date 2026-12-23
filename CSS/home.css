@@ -29,7 +29,7 @@
             rgba(3, 8, 23, 0.35),
             transparent 55%
         ),
-        url("../images/background/home-hero.png")
+        url("../images/background/home-hero.webp")
         center center / cover no-repeat;
     background-color: var(--navy-950);
 }
@@ -240,7 +240,7 @@
             rgba(3, 8, 23, 0.48),
             rgba(3, 8, 23, 0.68)
         ),
-        url("../images/background/works-museum-bg.png")
+        url("../images/background/works-museum-bg.webp")
         center center / cover no-repeat;
     background-color: var(--navy-950);
 }
@@ -611,7 +611,7 @@
                 rgba(3, 8, 23, 0.5),
                 transparent
             ),
-            url("../images/background/home-hero.png")
+            url("../images/background/home-hero.webp")
             center center / cover no-repeat;
         background-position: center center;
     }

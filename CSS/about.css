@@ -312,7 +312,7 @@
       rgba(3, 8, 23, 0.18),
       rgba(3, 8, 23, 0.32)
     ),
-    url("../images/background/about_panorama_1.png");
+    url("../images/background/about_panorama_1.webp");
 }
 
 /* IMAGE 2 : CONCEPT */
@@ -322,7 +322,7 @@
       rgba(3, 8, 23, 0.28),
       rgba(3, 8, 23, 0.38)
     ),
-    url("../images/background/about_panorama_2.png");
+    url("../images/background/about_panorama_2.webp");
 }
 
 /* IMAGE 3 : PHILOSOPHY */
@@ -332,7 +332,7 @@
       rgba(3, 8, 23, 0.28),
       rgba(3, 8, 23, 0.42)
     ),
-    url("../images/background/about_panorama_3.png");
+    url("../images/background/about_panorama_3.webp");
 }
 
 
@@ -451,7 +451,7 @@
   top: 0;
   width: 25%;
   height: 480px;
-  background-image: url("../images/wisteria-overlay.png");
+  background-image: url("../images/wisteria-overlay.webp");
   background-repeat: no-repeat;
   background-size: 200% 100%;
   transform-origin: top center;

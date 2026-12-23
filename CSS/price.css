@@ -386,6 +386,6 @@
       rgba(3, 8, 23, 0.58),
       rgba(3, 8, 23, 0.76)
     ),
-    url("../images/background/price-atelier-bg.png")
+    url("../images/background/price-atelier-bg.webp")
     center center / cover no-repeat;
 }

@@ -382,6 +382,6 @@
       rgba(3, 8, 23, 0.58),
       rgba(3, 8, 23, 0.76)
     ),
-    url("../images/background/contact-studio-bg.png")
+    url("../images/background/contact-studio-bg.webp")
     center center / cover no-repeat fixed;
 }

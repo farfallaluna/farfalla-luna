@@ -380,6 +380,6 @@
       rgba(3, 8, 23, 0.58),
       rgba(3, 8, 23, 0.72)
     ),
-    url("../images/background/journal-bg.png")
+    url("../images/background/journal-bg.webp")
     center center / cover no-repeat fixed;
 }
