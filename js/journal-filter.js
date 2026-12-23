@@ -49,6 +49,18 @@ document.addEventListener("DOMContentLoaded", () => {
         if (emptyMessage) {
           emptyMessage.hidden = visibleCount !== 0;
         }
+
+        // 押した直後に結果が見える位置まで動かす
+        const bar = document.querySelector(".journal-categories");
+        const header = document.querySelector(".site-header");
+        if (bar && header) {
+          const fixed = getComputedStyle(header).position === "fixed" ? header.offsetHeight : 0;
+          const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+          window.scrollTo({
+            top: bar.getBoundingClientRect().top + window.scrollY - fixed - 14,
+            behavior: reduce ? "auto" : "smooth"
+          });
+        }
   
       });
   

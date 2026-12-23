@@ -129,7 +129,7 @@ html{scroll-padding-top:72px}
 .luna-imm .page-hero p{color:var(--silver);text-wrap:balance}
 .luna-page:not(.home) main>.section{max-width:none}
 .luna-imm .luna-page:not(.home) main>.section{background:none;border:0;margin-bottom:0}
-.luna-imm .luna-page:not(.home) main>.section:not(.works-stage){margin-top:125vh}
+.luna-imm .luna-page:not(.home) main>.section:not(.works-stage):not(.journal-list){margin-top:125vh}
 .luna-imm .luna-page:not(.home) .site-footer{margin-top:55vh}
 .luna-imm .luna-page:not(.home) main p,.luna-imm .luna-page:not(.home) main li{color:var(--silver)}
 .luna-imm .luna-page:not(.home) main .eyebrow{color:var(--blue-bright)}
@@ -208,11 +208,12 @@ html{scroll-padding-top:72px}
 @media (min-width:641px) and (max-height:620px){.luna-imm .works .work-project p{font-size:13px;letter-spacing:0}.luna-imm .works .work-project h2{font-size:17px}.luna-imm .works .work-project a{padding:0 14px;font-size:13px}}
 
 /* JOURNAL */
-.luna-imm .journal .journal-categories{margin-top:60vh;position:relative}
+.luna-imm .journal .journal-categories{margin:8vh auto 0;position:relative}
 .luna-imm .journal .journal-categories a{background:rgba(3,8,23,.82);min-height:40px;display:grid;place-items:center;padding:0 15px;font-size:12px}
 .luna-imm .journal .journal-categories a.is-active{background:rgba(73,111,184,.85);border-color:var(--blue-bright)}
-.luna-imm .luna-page.journal main>.journal-list{display:block;margin-top:0;padding:30px 20px 0}
-.luna-imm .journal .journal-list article{box-sizing:border-box;width:min(640px,100%);margin:45vh auto 0;padding:32px 28px}
+.luna-imm .luna-page.journal main>.journal-list{display:flex;flex-direction:column;gap:26vh;margin-top:0;padding:28px 20px 0}
+.luna-imm .journal .journal-list article{box-sizing:border-box;width:min(640px,100%);margin:0 auto;padding:32px 28px}
+.luna-imm .journal #journal-empty:not([hidden]){margin:0 auto;padding:26px 30px;background:rgba(3,8,23,.82);border:1px solid rgba(180,200,255,.28);border-radius:4px}
 .luna-imm .journal .journal-list p[role]{text-align:center}
 @media (min-width:1000px){.luna-imm .journal .journal-list article{width:min(600px,48vw);padding:44px;margin-left:max(3vw,calc(50vw - 600px))}.luna-imm .journal .journal-list article:nth-of-type(even){margin-left:auto;margin-right:max(3vw,calc(50vw - 600px))}}
 .luna-imm .journal .journal-list article a{font-size:14px;padding-block:8px}
