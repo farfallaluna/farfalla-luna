@@ -20,9 +20,15 @@
   <link rel="stylesheet" href="../CSS/about.css">
   <link rel="stylesheet" href="../CSS/animation.css">
   <link rel="stylesheet" href="../CSS/responsive.css">
+  <link rel="stylesheet" href="../CSS/immersive.css">
 </head>
 
-<body class="about">
+<body class="about luna-page">
+
+  <!-- IMMERSIVE STAGE（動く背景） -->
+  <canvas id="luna-stage" aria-hidden="true"></canvas>
+  <img class="luna-wisteria" src="../images/immersive/wisteria.webp" alt="" aria-hidden="true">
+
 
   <!-- BGM -->
   <audio
@@ -51,7 +57,7 @@
 
     <a class="site-logo" href="index.html" aria-label="farfalla_LUNA HOME">
       <img
-        src="../images/logo/farfalla-luna-logo.png"
+        src="../images/immersive/logo.webp"
         alt="farfalla_LUNA"
         class="site-logo-image"
       >
@@ -73,6 +79,7 @@
     <a class="header-cta" href="contact.html">
       制作を相談する
     </a>
+    <button type="button" class="luna-menu" id="luna-menu" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i></button>
 
   </header>
 
@@ -284,7 +291,7 @@
           <p class="profile-anonymity"
              data-about-motion="clarity"
              data-about-delay="5">
-            ※公式ビジュアルを使用した匿名ブランドとして活動しています。
+            ※AIで制作した公式ビジュアルを使用し、匿名ブランドとして活動しています。
           </p>
 
         </div>
@@ -333,6 +340,7 @@
       <a href="contact.html">CONTACT</a>
     </nav>
 
+    <small class="ai-note" style="display:block;margin-bottom:14px;font-size:12px;line-height:1.9">※当サイトの背景・イメージ画像の一部には、AIとの共創をテーマに、AI生成画像を使用しています。<br>掲載作品のデザイン・イラストは、オリジナルで一から制作しています（展示イメージの背景を除く）。</small>
     <small>© 2026 farfalla_LUNA. All Rights Reserved.</small>
 
   </footer>
@@ -341,6 +349,7 @@
   <script src="../js/main.js" defer></script>
   <script src="../js/navigation.js" defer></script>
   <script src="../js/audio.js" defer></script>
+  <script src="../js/immersive.js" defer></script>
 
 </body>
 </html>

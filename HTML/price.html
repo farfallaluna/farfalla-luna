@@ -22,9 +22,14 @@
   <link rel="stylesheet" href="../CSS/price.css">
   <link rel="stylesheet" href="../CSS/animation.css">
   <link rel="stylesheet" href="../CSS/responsive.css">
+  <link rel="stylesheet" href="../CSS/immersive.css">
 </head>
 
-<body class="price">
+<body class="price luna-page">
+
+  <!-- IMMERSIVE STAGE（動く背景） -->
+  <canvas id="luna-stage" aria-hidden="true"></canvas>
+
 
   <!-- BGM -->
   <audio
@@ -59,7 +64,7 @@
   aria-label="farfalla_LUNA HOME"
 >
   <img
-    src="../images/logo/farfalla-luna-logo.png"
+    src="../images/immersive/logo.webp"
     alt="farfalla_LUNA"
     class="site-logo-image"
   >
@@ -81,6 +86,7 @@
     <a class="header-cta" href="contact.html">
       制作を相談する
     </a>
+    <button type="button" class="luna-menu" id="luna-menu" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i></button>
 
   </header>
 
@@ -110,7 +116,7 @@
     </section>
 
     <!-- MONTHLY & PACKAGE PLANS -->
-    <section class="section price-section lunar-collection" data-scroll="up">
+    <section class="section price-section lunar-collection">
 
   <p class="eyebrow">LUNAR COLLECTION</p>
   <h2>Monthly &amp; Website Plans</h2>
@@ -125,7 +131,7 @@
     あなたの目的に合わせた制作プランをご用意しています。
   </p>
 
-  <h3>LUNAR ORIGIN</h3>
+  <div class="luna-plan"><h3>LUNAR ORIGIN</h3>
   <p>始まり — 小さな想いを、最初のかたちへ。</p>
   <p>占い師・サロン向け。テンプレートを元にしたLP1ページと予約ボタンのプラン（修正2回まで）。</p>
   <ul>
@@ -133,8 +139,8 @@
     <li>または 月額：5,000円（12ヶ月・初期費用0円）</li>
     <li>SNSテンプレート：＋10,000円</li>
   </ul>
-
-  <h3>LUNAR BLOOM</h3>
+      </div>
+      <div class="luna-plan"><h3>LUNAR BLOOM</h3>
   <p>開花 — あなたの世界観を、ひとつのブランドへ。</p>
   <p>占い師・サロン・作家向け。個人サイト4〜5ページ、ロゴ制作。</p>
   <ul>
@@ -143,8 +149,8 @@
     <li>月額契約：12ヶ月</li>
     <li>買い切り後の保守：月額3,000円</li>
   </ul>
-
-  <h3>LUNAR SIGNATURE</h3>
+      </div>
+      <div class="luna-plan"><h3>LUNAR SIGNATURE</h3>
   <p>確立 — あなたにしか描けない世界を、公式の姿へ。</p>
   <p>VTuber・歌い手向け。キャラクターデザイン（立ち絵1枚・ラフ2案・修正3回まで）、公式サイト、配信用素材。</p>
   <ul>
@@ -154,8 +160,8 @@
     <li>月額契約：12ヶ月</li>
     <li>買い切り後の保守：月額3,000円</li>
   </ul>
-
-  <h3>LUNAR EVOLVE</h3>
+      </div>
+      <div class="luna-plan"><h3>LUNAR EVOLVE</h3>
   <p>進化 — 新しい表現を共に試し、ブランドを進化させる。</p>
   <p>
     LUNAR BLOOMと同じ制作内容を、
@@ -169,14 +175,15 @@
     <li>契約期間：最低12ヶ月</li>
     <li>ドメイン・サーバー費用：月額料金に含む</li>
   </ul>
-
-  <h3>LUNAR CARE</h3>
+      </div>
+      <div class="luna-plan"><h3>LUNAR CARE</h3>
   <p>維持 — 制作したサイトの価値を、継続的に守る。</p>
   <p>サーバー管理と軽微な修正に対応する保守プラン。</p>
   <ul>
     <li>月額：3,000円</li>
     <li>対応範囲：月30分までの軽微な修正</li>
   </ul>
+      </div>
 
   <p>
     月額プランは最低12ヶ月契約です。
@@ -190,7 +197,7 @@
 
  
     <!-- WEB DESIGN -->
-    <section class="section price-section" data-scroll="up">
+    <section class="section price-section" id="price-web" data-scroll="up">
 
       <h2 data-scroll="up" data-delay="1">Web Design &amp; Development</h2>
 
@@ -208,7 +215,7 @@
 
     
     <!-- ILLUSTRATION -->
-    <section class="section price-section" data-scroll="up">
+    <section class="section price-section" id="price-illustration" data-scroll="up">
 
       <h2>Illustration &amp; Concept Art</h2>
 
@@ -225,7 +232,7 @@
 
 
     <!-- BRANDING -->
-    <section class="section price-section" data-scroll="up">
+    <section class="section price-section" id="price-branding" data-scroll="up">
 
       <h2>Branding &amp; Visual Design</h2>
 
@@ -240,7 +247,7 @@
 
 
     <!-- SNS & DIGITAL CREATIVE -->
-    <section class="section price-section" data-scroll="up">
+    <section class="section price-section" id="price-sns" data-scroll="up">
 
       <h2>SNS &amp; Digital Creative</h2>
 
@@ -255,7 +262,7 @@
     </section>
 
     <!-- OPTIONS -->
-    <section class="section price-section" data-scroll="up">
+    <section class="section price-section" id="price-options" data-scroll="up">
 
       <h2>Options</h2>
 
@@ -371,6 +378,7 @@
       <a href="contact.html">CONTACT</a>
     </nav>
 
+    <small class="ai-note" style="display:block;margin-bottom:14px;font-size:12px;line-height:1.9">※当サイトの背景・イメージ画像の一部には、AIとの共創をテーマに、AI生成画像を使用しています。<br>掲載作品のデザイン・イラストは、オリジナルで一から制作しています（展示イメージの背景を除く）。</small>
     <small>
       © 2026 farfalla_LUNA. All Rights Reserved.
     </small>
@@ -382,6 +390,7 @@
   <script src="../js/main.js" defer></script>
   <script src="../js/navigation.js" defer></script>
   <script src="../js/audio.js" defer></script>
+  <script src="../js/immersive.js" defer></script>
 
 </body>
 </html>

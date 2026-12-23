@@ -16,9 +16,14 @@
   <link rel="stylesheet" href="../CSS/works.css">
   <link rel="stylesheet" href="../CSS/animation.css">
   <link rel="stylesheet" href="../CSS/responsive.css">
+  <link rel="stylesheet" href="../CSS/immersive.css">
 </head>
 
-<body class="works">
+<body class="works luna-page">
+
+  <!-- IMMERSIVE STAGE（動く背景） -->
+  <canvas id="luna-stage" aria-hidden="true"></canvas>
+
 
   <!-- BGM -->
   <audio
@@ -51,7 +56,7 @@
     aria-label="farfalla_LUNA HOME"
   >
     <img
-      src="../images/logo/farfalla-luna-logo.png"
+      src="../images/immersive/logo.webp"
       alt="farfalla_LUNA"
       class="site-logo-image"
     >
@@ -73,6 +78,7 @@
     <a class="header-cta" href="contact.html">
       制作を相談する
     </a>
+    <button type="button" class="luna-menu" id="luna-menu" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i></button>
 
   </header>
 
@@ -116,6 +122,7 @@
     
 
 <!-- CATEGORY FILTER -->
+<div class="works-stage">
 <nav class="works-filter" aria-label="制作実績カテゴリー">
   <a href="#all" data-filter="all" class="is-active" aria-pressed="true">All</a>
   <a href="#web-design" data-filter="web-design" aria-pressed="false">Web Design</a>
@@ -136,79 +143,30 @@ aria-label="制作実績一覧">
 
 <article class="work-project" id="project-01" data-category="web-design branding">
   <h2>Project 01 — Web / Branding</h2>
-  <p>プロジェクト概要・制作背景。</p>
+  <p>ブランドの世界観を視覚的に表現した、Webサイト制作。</p>
   <a href="project-01.html">VIEW PROJECT ↗</a>
 </article>
 
 <article class="work-project" id="project-02" data-category="illustration">
   <h2>Project 02 — Illustration</h2>
-  <p>プロジェクト概要・制作背景。</p>
+  <p>独自の世界観と物語性を大切にした、オリジナルイラスト。</p>
   <a href="project-02.html">VIEW PROJECT ↗</a>
 </article>
 
 <article class="work-project" id="project-03" data-category="branding illustration">
   <h2>Project 03 — Visual Design</h2>
-  <p>プロジェクト概要・制作背景。</p>
+  <p>企画の世界観を、色彩と構図で形にするデザイン制作。</p>
   <a href="project-03.html">VIEW PROJECT ↗</a>
 </article>
 
 <article class="work-project" id="project-04" data-category="digital-creative">
   <h2>Project 04 — Digital Creative</h2>
-  <p>プロジェクト概要・制作背景。</p>
+  <p>WebやSNSで、ブランドの魅力を伝えるコンテンツ制作。</p>
   <a href="project-04.html">VIEW PROJECT ↗</a>
 </article>
 
 </section>
-
-
-
-    <!-- PROJECT DETAIL TEMPLATE -->
-    <section class="section project-detail-template">
-
-      <p class="eyebrow">PROJECT ARCHIVE</p>
-      <h2>Project Detail Template</h2>
-
-      <div class="project-detail-item">
-        <h3>Overview</h3>
-        <p>プロジェクトの概要・制作背景。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Purpose</h3>
-        <p>制作の目的と解決したい課題。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Concept</h3>
-        <p>コンセプトやデザインの方向性。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Creative Process</h3>
-        <p>企画・設計・デザイン・制作の流れ。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Scope of Work</h3>
-        <p>担当した業務範囲。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Tools &amp; Technologies</h3>
-        <p>使用ツール・技術。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Deliverables</h3>
-        <p>制作物・納品内容。</p>
-      </div>
-
-      <div class="project-detail-item">
-        <h3>Reflection</h3>
-        <p>制作を通じて得られた気づきや改善点。</p>
-      </div>
-
-    </section>
+</div>
 
   </main>
 
@@ -229,6 +187,7 @@ aria-label="制作実績一覧">
       <a href="contact.html">CONTACT</a>
     </nav>
 
+    <small class="ai-note" style="display:block;margin-bottom:14px;font-size:12px;line-height:1.9">※当サイトの背景・イメージ画像の一部には、AIとの共創をテーマに、AI生成画像を使用しています。<br>掲載作品のデザイン・イラストは、オリジナルで一から制作しています（展示イメージの背景を除く）。</small>
     <small>©　2026 farfalla_LUNA. All Rights Reserved.</small>
 
   </footer>
@@ -239,6 +198,7 @@ aria-label="制作実績一覧">
   <script src="../js/audio.js" defer></script>
   <script src="../js/works-leaves.js" defer></script>
   <script src="../js/works-filter.js" defer></script>
+  <script src="../js/immersive.js" defer></script>
 
 </body>
 </html>

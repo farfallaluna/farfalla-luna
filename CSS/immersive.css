@@ -1,0 +1,245 @@
+/* ========================================
+   farfalla_LUNA — IMMERSIVE STAGE
+   文字の書体は variables.css のまま使用。
+   .luna-imm は動く背景が使えるときだけ付く。
+======================================== */
+#luna-stage{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;display:none;background:var(--navy-950)}
+.luna-imm #luna-stage{display:block}
+.luna-wisteria{display:none}
+.home .cursor-butterfly{display:none}
+
+/* ヘッダー：常に押せる位置に */
+.luna-page .site-header{position:fixed;top:0;left:0;right:0;z-index:1000;min-height:64px;padding:8px clamp(16px,4vw,56px);flex-wrap:nowrap;border-bottom:0;
+  background:linear-gradient(180deg,rgba(3,8,23,.96),rgba(3,8,23,.86) 70%,transparent)}
+.luna-page .site-logo-image{width:48px;height:48px}
+.luna-menu{display:none}
+html{scroll-padding-top:72px}
+
+@media (max-width:900px){
+  .luna-page .site-header{justify-content:flex-start;gap:10px}
+  .luna-page .site-logo{margin-right:auto;gap:8px;font-size:17px}
+  .luna-page .site-logo-image{width:40px;height:40px}
+  .luna-page .site-logo small{font-size:9px;letter-spacing:.2em}
+  .luna-page .header-cta{padding:0 12px;min-height:40px;font-size:12px;white-space:nowrap}
+  .luna-menu{display:grid;place-content:center;gap:7px;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+  .luna-menu i{display:block;width:22px;height:1px;background:var(--silver);transition:transform .3s}
+  .is-open .luna-menu i:first-child{transform:translateY(4px) rotate(45deg)}
+  .is-open .luna-menu i:last-child{transform:translateY(-4px) rotate(-45deg)}
+  .luna-page .site-header nav{position:absolute;top:100%;left:0;right:0;width:auto;order:0;display:grid;grid-template-columns:1fr 1fr;gap:0;
+    background:rgba(3,8,23,.95);border-block:1px solid var(--line);visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+  .luna-page .site-header.is-open{background:rgba(3,8,23,.95)}
+  .luna-page .site-header.is-open nav{visibility:visible;opacity:1}
+  .luna-page .site-header nav a{display:grid;place-items:center;min-height:56px;font-size:13px}
+}
+.luna-menu:focus-visible,.luna-page a:focus-visible,.luna-page button:focus-visible{outline:2px solid var(--blue-bright);outline-offset:3px}
+
+/* ---------- ここから動く背景があるとき ---------- */
+.luna-imm main{overflow:visible}
+.luna-imm body::before{display:none}
+.luna-imm .luna-page{overflow-x:clip}
+/* オープニング */
+.luna-imm .luna-page::after{content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 1.2s;
+  background:#030817 url("../images/immersive/logo-l.webp") center/min(170px,40vw) auto no-repeat}
+.luna-loading .luna-page::after{opacity:1;visibility:visible;transition:none}
+.luna-imm .home .hero-content{animation:none}
+.luna-imm .home .hero-content>*{animation:luna-in 1.5s cubic-bezier(.22,1,.36,1) both}
+.luna-loading .home .hero-content>*{animation-play-state:paused}
+.luna-imm .home .hero-content>:nth-child(1){animation-delay:2.1s}
+.luna-imm .home .hero-content>:nth-child(2){animation-delay:2.4s}
+.luna-imm .home .hero-content>:nth-child(3){animation-delay:3s}
+.luna-imm .home .hero-content>:nth-child(4){animation-delay:3.3s}
+.luna-imm .home .hero-content>:nth-child(5){animation-delay:3.5s}
+.luna-imm .home .hero-content>:nth-child(6){animation-delay:3.7s}
+@keyframes luna-in{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+
+.luna-imm .home .hero{overflow:visible;min-height:100vh;min-height:100svh;margin-bottom:55vh;background:linear-gradient(90deg,rgba(3,8,23,.72),rgba(3,8,23,.3) 45%,transparent 70%);
+  -webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
+.luna-imm .home .hero-background{display:none}
+.luna-imm .home .hero-content{max-width:none;width:min(100%,860px)}
+.luna-imm .home h2,.luna-imm .home .section p,.luna-imm .home .hero-note,.luna-imm .home .hero-services{text-wrap:balance}
+@media (min-width:769px){
+  .luna-imm .home .hero{padding-block:90px 60px;justify-content:center;align-items:flex-start}
+  .luna-imm .home .hero-content h1{font-size:min(6.5vw,82px,10.4vh);margin:14px 0}
+  .luna-imm .home .hero-description{line-height:2}
+}
+.luna-imm .luna-wisteria{display:block;position:fixed;top:0;left:50%;width:max(100%,760px);max-width:none;margin-left:calc(max(100%,760px)/-2);z-index:0;pointer-events:none;transform-origin:50% 0;opacity:0;will-change:transform}
+.luna-imm main,.luna-imm .site-footer{position:relative;z-index:1}
+
+/* 場面のあいだに景色だけを見せる余白 */
+.luna-imm .home .section{max-width:none;background:none;border:0;text-shadow:0 0 14px rgba(3,8,23,.9),0 1px 3px rgba(3,8,23,.8)}
+.luna-imm .home .introduction,.luna-imm .home .philosophy,.luna-imm .home .why,.luna-imm .home .process{padding-top:85vh;padding-bottom:75vh}
+.luna-imm .home .why{max-width:none;padding-inline:max(24px,calc(50vw - 590px))}
+.luna-imm .home .section p{color:var(--silver)}
+.luna-imm .home .section .eyebrow{color:var(--blue-bright)}
+.luna-imm .home .contact-cta{padding-top:95vh;padding-bottom:26vh;background:linear-gradient(transparent 55%,rgba(20,18,52,.34) 72%,transparent)}
+.luna-imm .home .contact-cta>a{background:rgba(16,30,72,.82)}
+.luna-imm .site-footer{background:linear-gradient(rgba(3,8,23,.0),rgba(3,8,23,.82) 30%);border:0;padding-top:90px}
+
+/* SERVICES：1つずつ */
+.luna-imm .home .services{padding:85vh 0 60vh}
+.luna-imm .home .services>.eyebrow,.luna-imm .home .services>h2,.luna-imm .home .services>p{padding-inline:24px}
+.luna-imm .service-stage{height:460vh}
+.luna-imm .home .service-grid{position:sticky;top:0;height:100vh;height:100svh;margin:0;display:block}
+.luna-imm .home .service-grid article{position:absolute;left:max(7vw,calc(50vw - 590px));top:50%;width:min(440px,42vw);min-height:0;margin-top:-130px;padding:34px 32px;display:block;opacity:0;
+  background:linear-gradient(145deg,rgba(16,32,74,.74),rgba(4,11,30,.84));will-change:transform,opacity}
+.luna-imm .home .service-grid h3{font-size:21px;line-height:1.7;margin-bottom:16px}
+.luna-imm .home .service-grid article p{font-size:16px}
+/* WORKS：奥から額縁が近づく */
+.luna-imm .home .works{padding:85vh 0 60vh}
+.luna-imm .home .works>.eyebrow,.luna-imm .home .works>h2,.luna-imm .home .works>p{padding-inline:24px}
+.luna-imm .home .works-stage{height:500vh;margin-top:-25vh}
+.luna-imm .home .works-horizontal{position:sticky;top:0;height:100vh;height:100svh;max-width:none;margin:0;padding:0;display:block;overflow:clip;perspective:1000px;cursor:auto}
+.luna-imm .home .works-horizontal article{position:absolute;left:50%;top:50%;--w:min(860px,92vw,(100vh - 200px)*var(--r,1.777));width:var(--w);margin-left:calc(var(--w)/-2);margin-top:calc(var(--w)/var(--r,1.777)/-2 - 12px);
+  min-height:0;padding:0;border:0;background:none;display:block;text-align:center;opacity:0;will-change:transform,opacity}
+.luna-imm .home .works-horizontal img{width:100%;height:auto;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(110,140,255,.16)}
+.luna-imm .home .works-horizontal h3{margin-top:22px;font-size:20px}
+.luna-imm .home .works-horizontal p{font-size:15px}
+
+.luna-imm .home .why-list{background:rgba(3,8,23,.42)}
+
+@media (max-width:768px){
+  .luna-imm .home .hero{justify-content:flex-end;padding:90px 24px 78px;background:linear-gradient(transparent 26%,rgba(3,8,23,.62) 52%,rgba(3,8,23,.8) 88%)}
+  .luna-imm .home .hero-content{width:100%}
+  .luna-imm .home .hero-content .eyebrow{font-size:12px;letter-spacing:.14em}
+  .luna-imm .home .hero-content h1{margin:10px 0 12px;font-size:clamp(32px,9vw,56px);line-height:1.45;letter-spacing:.08em}
+  .luna-imm .home .hero-description{line-height:1.9}
+  .luna-imm .home .hero-services{margin-top:10px;font-size:13px;letter-spacing:.04em}
+  .luna-imm .home .hero-actions{flex-direction:row;gap:10px;margin-top:20px;max-width:none}
+  .luna-imm .home .hero-actions .button{flex:1;min-width:0;width:auto;padding:12px 6px;font-size:15px;letter-spacing:.04em;white-space:nowrap}
+  .luna-imm .home .hero-note{margin-top:16px}
+  .luna-imm .home .hero-scroll{display:none}
+  .luna-imm .home .introduction p{font-size:15px;text-wrap:pretty}
+  .luna-imm .home .introduction h2{font-size:clamp(20px,5.9vw,28px);letter-spacing:.03em}
+  .luna-imm .home .contact-cta h2{font-size:clamp(20px,6vw,30px);letter-spacing:.04em}
+  .luna-imm .home .hero-note{letter-spacing:.03em}
+  .luna-imm .site-footer{padding-bottom:84px}
+  .luna-imm .home .service-grid article{left:20px;right:20px;width:auto;top:auto;bottom:86px;margin:0;padding:24px 22px}
+  .luna-imm .home .service-grid h3{font-size:19px;margin-bottom:10px}
+  .luna-imm .home .why-list{margin-inline:-8px;padding-inline:10px}
+}
+.luna-imm .luna-page{line-break:strict;word-break:auto-phrase}
+
+/* ========================================
+   下層ページ
+======================================== */
+.luna-imm .wisteria-decoration{display:none}
+.luna-imm main{display:flow-root}
+.luna-imm .page-hero{position:relative;box-sizing:border-box;min-height:100vh!important;min-height:100svh!important;padding:110px 24px 90px!important;background:radial-gradient(ellipse 60% 42% at 50% 52%,rgba(3,8,23,.66),rgba(3,8,23,.4) 60%,transparent)!important;text-shadow:0 0 16px rgba(3,8,23,.95),0 1px 3px rgba(3,8,23,.8)}
+.luna-imm .page-hero h1{font-weight:400;text-wrap:balance}
+.luna-imm .page-hero p{color:var(--silver);text-wrap:balance}
+.luna-page:not(.home) main>.section{max-width:none}
+.luna-imm .luna-page:not(.home) main>.section{background:none;border:0;margin-bottom:0}
+.luna-imm .luna-page:not(.home) main>.section:not(.works-stage){margin-top:125vh}
+.luna-imm .luna-page:not(.home) .site-footer{margin-top:55vh}
+.luna-imm .luna-page:not(.home) main p,.luna-imm .luna-page:not(.home) main li{color:var(--silver)}
+.luna-imm .luna-page:not(.home) main .eyebrow{color:var(--blue-bright)}
+.luna-imm main p{text-wrap:pretty}
+
+/* 本文パネル：文字の後ろをしっかり暗くする */
+.luna-imm .luna-page .service-section,.luna-imm .luna-page .price-section:not(.lunar-collection),.luna-imm .luna-page .price-payment,.luna-imm .luna-page .price-notes,.luna-imm .luna-page .project-detail-template,.luna-imm .luna-plan,.luna-imm .journal-list article,.luna-imm .contact-form{
+  background:linear-gradient(160deg,rgba(10,22,56,.86),rgba(3,8,23,.9))!important;border:1px solid rgba(180,200,255,.28)!important;border-radius:4px;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.luna-imm .luna-page .service-section,.luna-imm .luna-page .price-section,.luna-imm .luna-page .price-payment,.luna-imm .luna-page .price-notes{width:auto}
+.luna-imm .luna-page .service-section>p:not(.eyebrow),.luna-imm .luna-page .service-section li,.luna-imm .luna-page .creative-direction>p:not(.eyebrow),.luna-imm .luna-page .price-section li,.luna-imm .luna-page .price-payment li,.luna-imm .luna-page .price-notes li,.luna-imm .luna-page .price-payment p:not(.eyebrow),.luna-imm .luna-page .price-notes p:not(.eyebrow),.luna-imm .luna-plan p,.luna-imm .journal-list article p:not(.eyebrow){font-size:15px}
+
+/* スクロール連動の位置決め */
+.luna-imm #web-design,.luna-imm #illustration,.luna-imm #branding,.luna-imm #digital-creative{scroll-margin-top:20px}
+
+/* SERVICES / PRICE：横画面ではパネルを左右に寄せ、反対側に見どころ */
+@media (min-width:1000px){
+  .luna-imm .service-section,.luna-imm .price-section:not(.lunar-collection){box-sizing:border-box;width:min(560px,44vw)!important;margin-left:auto!important;margin-right:max(5vw,calc(50vw - 620px))!important;padding:44px 42px!important}
+  .luna-imm #illustration,.luna-imm #digital-creative,.luna-imm #price-illustration,.luna-imm #price-sns{margin-left:max(5vw,calc(50vw - 620px))!important;margin-right:auto!important}
+  .luna-imm .service-section ul,.luna-imm .price-section ul{grid-template-columns:1fr}
+}
+@media (max-width:999px){
+  .luna-imm .service-section,.luna-imm .price-section:not(.lunar-collection),.luna-imm .price-payment,.luna-imm .price-notes,.luna-imm .project-detail-template{margin-inline:auto!important;width:min(640px,100% - 32px)!important}
+}
+.luna-imm .luna-page.price main>.price-section:not(.lunar-collection){margin-top:95vh}
+.luna-imm .luna-page.price main>#price-options,.luna-imm .luna-page.price main>.price-notes{margin-top:70vh}
+.luna-imm .price-payment,.luna-imm .price-notes,.luna-imm .project-detail-template{box-sizing:border-box}
+@media (min-width:1000px){.luna-imm .price-payment,.luna-imm .price-notes,.luna-imm .project-detail-template{width:min(860px,90vw)!important;margin-inline:auto!important;padding:48px 52px!important}}
+
+.luna-imm .luna-page .lunar-collection>p{font-size:15px}
+@media (max-width:999px){.luna-imm .luna-page .service-section,.luna-imm .luna-page .price-section:not(.lunar-collection),.luna-imm .luna-page .price-payment,.luna-imm .luna-page .price-notes,.luna-imm .luna-page .project-detail-template{padding:34px 22px!important}}
+
+/* PRICE：月の満ち欠けとプラン */
+.luna-plan h3{margin:32px 0 12px;padding-top:28px;border-top:1px solid rgba(160,157,220,.22);color:#e1d7ff;font-size:clamp(19px,2.5vw,24px);letter-spacing:.12em;font-weight:500}
+.luna-plan h3+p{margin-bottom:8px;color:#d7c7ff}
+.luna-plan p{line-height:2.1;font-size:14px}
+.luna-imm .luna-page.price main>.lunar-collection{padding:0 max(20px,calc(50vw - 600px))!important;box-shadow:none;box-sizing:border-box;width:100%}
+.luna-imm .luna-page .luna-plan{box-sizing:border-box;margin:75vh auto 0;padding:28px 22px;width:min(640px,100%)}
+.luna-imm .luna-plan h3{margin-top:0;padding-top:0;border-top:0;font-size:clamp(21px,2.6vw,27px)}
+.luna-imm .luna-plan h3+p{color:#d7c7ff!important}
+.luna-imm .luna-page .lunar-collection>p:last-child{box-sizing:border-box;margin:40px auto 0;padding:20px 22px;width:min(640px,100%);background:rgba(3,8,23,.86);border:1px solid rgba(180,200,255,.28);font-size:14px}
+@media (min-width:1000px){
+  .luna-imm .luna-page .luna-plan,.luna-imm .luna-page .lunar-collection>p:last-child{margin-left:0;width:min(560px,46vw);padding:40px}
+  .luna-imm .lunar-collection>.eyebrow,.luna-imm .lunar-collection>h2,.luna-imm .lunar-collection>p{text-align:left!important;max-width:min(560px,46vw)}
+}
+
+/* WORKS：額縁のように1点ずつ */
+.luna-imm .luna-page.works main>.works-intro{margin-top:115vh;padding-block:70px;background:radial-gradient(ellipse 75% 60% at 50% 50%,rgba(3,8,23,.82),rgba(3,8,23,.5) 60%,transparent)}
+.luna-imm .works-leaf-layer{z-index:0}
+.luna-imm .works .works-stage{position:relative;margin-top:70vh}
+.luna-imm .works .works-filter{position:sticky;top:72px;z-index:30;margin:0 auto;padding:10px 12px;gap:8px}
+.luna-imm .works .works-filter a{background:rgba(3,8,23,.82);min-height:40px;display:grid;place-items:center;padding:0 14px;font-size:12px}
+.luna-imm .works .works-filter a.is-active{background:rgba(73,111,184,.85);border-color:var(--blue-bright)}
+.luna-imm .works .works-gallery{position:sticky;top:0;display:block;height:100vh;height:100svh;max-width:none;margin:-60px 0 0;overflow-x:clip;overflow-y:visible;perspective:1000px;--top:136px;--cap:88px;--pad:12px;--avail:calc(100vh - var(--top) - var(--pad))}
+@supports (height:100svh){.luna-imm .works .works-gallery{--avail:calc(100svh - var(--top) - var(--pad))}}
+@media (max-width:640px){.luna-imm .works .works-gallery{--top:190px;--cap:176px}}
+@media (min-width:641px) and (max-width:1100px){.luna-imm .works .works-gallery{--pad:58px}}
+@media (max-width:360px){.luna-imm .works .works-gallery{--cap:200px}}
+.luna-imm .works .work-project{--w:min(820px,92vw,104vh,(var(--avail) - var(--cap))*var(--r,1.777));position:absolute;left:50%;top:calc(var(--top) + (var(--avail) - var(--cap) - var(--w)/var(--r,1.777))/2);width:var(--w);margin:0;translate:-50% 0;min-height:0;padding:0;border:0;border-radius:0;overflow:visible;background:none!important;display:block;text-align:center;opacity:0;transition:none;box-shadow:none;will-change:transform,opacity}
+.luna-imm .works .work-project[hidden]{display:none}
+.luna-imm .works .work-project::before{position:relative;inset:auto;display:block;width:var(--w);margin-inline:auto;height:auto;aspect-ratio:var(--r,1.777);border:1px solid rgba(205,218,255,.5);border-radius:0;background:var(--pic) center/cover;box-shadow:0 0 0 8px rgba(3,8,23,.75),0 0 0 9px rgba(180,200,255,.35),0 30px 80px rgba(0,0,0,.6),0 0 70px rgba(110,140,255,.2)}
+.luna-imm .works .work-project::after{display:none}
+.luna-imm .works .work-project h2{margin:24px 0 2px;font-size:20px;line-height:1.5;text-shadow:0 0 14px #030817}
+.luna-imm .works .work-project p{font-size:14px;text-shadow:0 0 12px #030817}
+.luna-imm .works .work-project a{display:inline-grid;place-items:center;min-height:44px;margin-top:10px;padding:0 22px;border:1px solid var(--blue);background:rgba(16,30,72,.85);font-size:14px}
+.works{--p1:url("../images/immersive/p-1.webp");--p2:url("../images/immersive/p-2.webp");--p3:url("../images/immersive/p-3.webp");--p4:url("../images/immersive/p-4.webp")}
+#project-01{--pic:var(--p1)}#project-02{--pic:var(--p2)}#project-03{--pic:var(--p3);--r:1.333}#project-04{--pic:var(--p4)}
+
+@media (min-width:641px){
+  .luna-imm .works .work-project{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;align-items:center;text-align:left}
+  .luna-imm .works .work-project::before{grid-column:1/-1}
+  .luna-imm .works .work-project h2{margin:20px 0 0;font-size:19px}
+  .luna-imm .works .work-project p{grid-column:1;margin:0;line-height:1.7}
+  .luna-imm .works .work-project a{grid-area:2/2/4/3;margin:20px 0 0;white-space:nowrap}
+}
+
+@media (min-width:641px) and (max-height:620px){.luna-imm .works .work-project p{font-size:13px;letter-spacing:0}.luna-imm .works .work-project h2{font-size:17px}.luna-imm .works .work-project a{padding:0 14px;font-size:13px}}
+
+/* JOURNAL */
+.luna-imm .journal .journal-categories{margin-top:60vh;position:relative}
+.luna-imm .journal .journal-categories a{background:rgba(3,8,23,.82);min-height:40px;display:grid;place-items:center;padding:0 15px;font-size:12px}
+.luna-imm .journal .journal-categories a.is-active{background:rgba(73,111,184,.85);border-color:var(--blue-bright)}
+.luna-imm .luna-page.journal main>.journal-list{display:block;margin-top:0;padding:30px 20px 0}
+.luna-imm .journal .journal-list article{box-sizing:border-box;width:min(640px,100%);margin:45vh auto 0;padding:32px 28px}
+.luna-imm .journal .journal-list p[role]{text-align:center}
+@media (min-width:1000px){.luna-imm .journal .journal-list article{width:min(600px,48vw);padding:44px;margin-left:max(3vw,calc(50vw - 600px))}.luna-imm .journal .journal-list article:nth-of-type(even){margin-left:auto;margin-right:max(3vw,calc(50vw - 600px))}}
+.luna-imm .journal .journal-list article a{font-size:14px;padding-block:8px}
+
+/* CONTACT */
+.luna-imm .contact .contact-form{box-sizing:border-box;padding:32px 22px}
+.luna-imm .contact .contact-form input:not([type=radio]):not([type=checkbox]),.luna-imm .contact .contact-form textarea{font-size:16px}
+@media (min-width:769px){.luna-imm .contact .contact-form{padding:48px 52px}}
+.luna-imm .luna-page.contact main>.section{padding-inline:16px}
+
+/* 文字の出現は短く（待たずに読めるように） */
+.luna-imm [data-scroll],.luna-imm .about-main [data-about-motion]{transition-duration:.7s;filter:blur(4px)}
+.luna-imm [data-scroll].is-visible,.luna-imm .about-main [data-about-motion].is-visible{filter:none}
+.luna-imm [data-delay],.luna-imm .about-main [data-about-delay]{transition-delay:.1s}
+.luna-imm .about-main [data-about-motion=left]{transform:translateX(-32px)}.luna-imm .about-main [data-about-motion=right]{transform:translateX(32px)}.luna-imm .about-main [data-about-motion=rise]{transform:translateY(32px)}
+.luna-imm .about-main [data-about-motion].is-visible{transform:none}
+
+/* ABOUT */
+.luna-imm .about #main>.section{background:none!important}
+.luna-imm .luna-page:not(.home) main{overflow-x:clip}
+.luna-imm .about .profile-information{background:rgba(3,8,23,.62);padding:28px 22px}
+@media (max-width:768px){.luna-imm .about .site-logo{margin-right:auto}.luna-imm .about main>.section{padding-inline:22px}}
+@supports (height:100svh){.luna-imm .home .works-horizontal article{--w:min(860px,92vw,(100svh - 200px)*var(--r,1.777))}}
+.luna-imm .home .works-horizontal article:nth-of-type(3){--r:1.333}
+.luna-imm .home .works-horizontal img{aspect-ratio:var(--r,1.777);object-fit:cover;border:1px solid rgba(205,218,255,.5);box-shadow:0 0 0 8px rgba(3,8,23,.75),0 0 0 9px rgba(180,200,255,.35),0 30px 80px rgba(0,0,0,.6),0 0 70px rgba(110,140,255,.2)}
+/* HOME：湖に映るロゴのオープニング */
+.luna-intro .home::after{opacity:0!important;visibility:hidden!important}
+.luna-imm .home .site-header,.luna-imm .home main{transition:opacity 1.3s ease .9s}
+.luna-imm .home .sound-toggle{transition:opacity 1.3s ease .9s,background .3s,border-color .3s}
+.luna-intro .home .site-header,.luna-intro .home main,.luna-intro .home .sound-toggle{opacity:0;transition:none}

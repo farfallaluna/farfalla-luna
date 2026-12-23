@@ -15,9 +15,15 @@
   <link rel="stylesheet" href="../CSS/home.css">
   <link rel="stylesheet" href="../CSS/animation.css">
   <link rel="stylesheet" href="../CSS/responsive.css">
+  <link rel="stylesheet" href="../CSS/immersive.css">
 </head>
 
-<body class="home">
+<body class="home luna-page">
+
+  <!-- IMMERSIVE STAGE（動く背景） -->
+  <canvas id="luna-stage" aria-hidden="true"></canvas>
+  <img class="luna-wisteria" src="../images/immersive/wisteria.webp" alt="" aria-hidden="true">
+
 
   <!-- BGM -->
   <audio
@@ -44,7 +50,7 @@
   <header class="site-header">
     <a class="site-logo" href="index.html" aria-label="farfalla_LUNA HOME">
       <img
-        src="../images/logo/farfalla-luna-logo.png"
+        src="../images/immersive/logo.webp"
         alt="farfalla_LUNA"
         class="site-logo-image"
       >
@@ -64,6 +70,7 @@
     </nav>
 
     <a class="header-cta" href="contact.html">制作を相談する</a>
+    <button type="button" class="luna-menu" id="luna-menu" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i></button>
   </header>
 
   <main id="main">
@@ -198,35 +205,37 @@
         想いや世界観を、最適なかたちで届けるための4つのクリエイティブ領域。
       </p>
 
+      <div class="service-stage">
       <div class="service-grid">
 
-        <article data-scroll="up">
+        <article>
           <h3>01 — Web Design &amp; Development</h3>
           <p>目的と世界観をつなぐ、Webサイト制作。</p>
           <a href="service.html#web-design">詳しく見る</a>
         </article>
 
-        <article data-scroll="up" data-delay="1">
+        <article>
           <h3>02 — Illustration &amp; Concept Art</h3>
           <p>物語と感情を描く、</p>
           <p>イラストレーション。</p>
           <a href="service.html#illustration">詳しく見る</a>
         </article>
 
-        <article data-scroll="up" data-delay="2">
+        <article>
           <h3>03 — Branding &amp; Visual Design</h3>
           <p>ブランドの本質を、</p>
           <p>視覚的な価値へ。</p>
           <a href="service.html#branding">詳しく見る</a>
         </article>
 
-        <article data-scroll="up" data-delay="3">
+        <article>
           <h3>04 — SNS &amp; Digital Creative</h3>
           <p>デジタル上の接点を、</p>
           <p>ブランド体験へ。</p>
           <a href="service.html#digital-creative">詳しく見る</a>
         </article>
 
+      </div>
       </div>
 
       <a href="service.html" data-scroll="fade">
@@ -248,52 +257,54 @@
         これまでに手がけた制作の一部をご紹介します。
       </p>
 
+      <div class="works-stage">
       <div class="works-horizontal" data-horizontal-gallery>
 
-        <article data-scroll="up">
+        <article>
           <a href="works.html#project-01">
             <img
-              src="../images/icons/works-branding-web.png"
-              alt="月と青い蝶をモチーフにしたブランディング・Webデザインのイメージ"
+              src="../images/immersive/p-1.webp"
+              alt="月夜の世界観でデザインしたWebサイトを、パソコンとスマートフォンに表示した様子"
             >
             <h3>Branding &amp; Web Design</h3>
             <p>ブランドサイト制作</p>
           </a>
         </article>
       
-        <article data-scroll="up" data-delay="1">
+        <article>
           <a href="works.html#project-02">
             <img
-              src="../images/icons/works-illustration.png"
-              alt="月明かりと青い蝶に包まれた幻想的な人物イラスト"
+              src="../images/immersive/p-2.webp"
+              alt="額縁に飾られた白い犬のイラスト"
             >
             <h3>Illustration &amp; Concept Art</h3>
             <p>ビジュアル・イラスト制作</p>
           </a>
         </article>
       
-        <article data-scroll="up" data-delay="2">
+        <article>
           <a href="works.html#project-03">
             <img
-              src="../images/icons/works-worldbuilding.png"
-              alt="月夜に浮かぶ幻想的な城と水辺の世界観"
+              src="../images/immersive/p-3.webp"
+              alt="買取のお知らせチラシのデザイン"
             >
-            <h3>World Building</h3>
-            <p>世界観・空間ビジュアル</p>
+            <h3>Visual Design</h3>
+            <p>チラシ・ビジュアル制作</p>
           </a>
         </article>
       
-        <article data-scroll="up" data-delay="3">
+        <article>
           <a href="works.html#project-04">
             <img
-              src="../images/icons/works-digital-creative.png"
-              alt="青い蝶をモチーフにしたデジタルクリエイティブ制作環境"
+              src="../images/immersive/p-4.webp"
+              alt="SNSデザインの制作例をタブレットに表示した様子"
             >
             <h3>Digital Creative</h3>
             <p>SNS・デジタルコンテンツ制作</p>
           </a>
         </article>
       
+      </div>
       </div>
       
 
@@ -572,6 +583,7 @@
       <a href="contact.html">CONTACT</a>
     </nav>
 
+    <small class="ai-note" style="display:block;margin-bottom:14px;font-size:12px;line-height:1.9">※当サイトの背景・イメージ画像の一部には、AIとの共創をテーマに、AI生成画像を使用しています。<br>掲載作品のデザイン・イラストは、オリジナルで一から制作しています（展示イメージの背景を除く）。</small>
     <small>© 2026 farfalla_LUNA. All Rights Reserved.</small>
   </footer>
 
@@ -580,6 +592,7 @@
   <script src="../js/navigation.js" defer></script>
   <script src="../js/audio.js" defer></script>
   <script src="../js/butterfly.js" defer></script>
+  <script src="../js/immersive.js" defer></script>
 
 </body>
 </html>

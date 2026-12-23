@@ -21,9 +21,14 @@
   <link rel="stylesheet" href="../CSS/journal.css">
   <link rel="stylesheet" href="../CSS/animation.css">
   <link rel="stylesheet" href="../CSS/responsive.css">
+  <link rel="stylesheet" href="../CSS/immersive.css">
 </head>
 
-<body class="journal">
+<body class="journal luna-page">
+
+  <!-- IMMERSIVE STAGE（動く背景） -->
+  <canvas id="luna-stage" aria-hidden="true"></canvas>
+
 
   <!-- BGM -->
   <audio
@@ -58,7 +63,7 @@
   aria-label="farfalla_LUNA HOME"
 >
   <img
-    src="../images/logo/farfalla-luna-logo.png"
+    src="../images/immersive/logo.webp"
     alt="farfalla_LUNA"
     class="site-logo-image"
   >
@@ -80,6 +85,7 @@
     <a class="header-cta" href="contact.html">
       制作を相談する
     </a>
+    <button type="button" class="luna-menu" id="luna-menu" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i></button>
 
   </header>
 
@@ -212,6 +218,7 @@
       <a href="contact.html">CONTACT</a>
     </nav>
 
+    <small class="ai-note" style="display:block;margin-bottom:14px;font-size:12px;line-height:1.9">※当サイトの背景・イメージ画像の一部には、AIとの共創をテーマに、AI生成画像を使用しています。<br>掲載作品のデザイン・イラストは、オリジナルで一から制作しています（展示イメージの背景を除く）。</small>
     <small>
       © 2026 farfalla_LUNA. All Rights Reserved.
     </small>
@@ -224,6 +231,7 @@
   <script src="../js/navigation.js" defer></script>
   <script src="../js/audio.js" defer></script>
   <script src="../js/journal-filter.js" defer></script>
+  <script src="../js/immersive.js" defer></script>
 
 </body>
 </html>
