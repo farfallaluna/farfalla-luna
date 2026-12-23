@@ -541,7 +541,7 @@ void main(){float r=length(gl_PointCoord-.5)*2.;float g=pow(max(1.-r,0.),2.2)+sm
 
   const frame = ms => {
     requestAnimationFrame(frame);
-    if (document.hidden) { last = 0; return; }
+    if (document.hidden || root.classList.contains("luna-shell")) { last = 0; return; }
     const now = ms / 1000;
     if (lakeFrame(now)) return;
     if (!start) start = now;
