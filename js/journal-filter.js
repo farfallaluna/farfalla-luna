@@ -9,6 +9,16 @@ document.addEventListener("DOMContentLoaded", () => {
     );
   
     const emptyMessage = document.getElementById("journal-empty");
+
+    // 記事のないカテゴリーは隠す（記事を追加すると自動で表示される）
+    filterButtons.forEach((button) => {
+        const category = button.dataset.filter;
+        if (category === "all") return;
+        const hasArticle = [...articles].some((article) =>
+            article.dataset.category.split(" ").includes(category)
+        );
+        if (!hasArticle) button.style.display = "none";
+    });
   
     filterButtons.forEach((button) => {
   

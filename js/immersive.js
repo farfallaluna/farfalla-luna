@@ -61,11 +61,11 @@
       cam: [[0, -.75, 0, 1.12, 0], [1, .55, .16, 1.25, .8]],
       flyP: [[0, -.3, .15, .6, .4, .8], [.3, .7, .72, .17, .5, .8], [.9, -.7, .74, .17, -.5, .8], [1, 0, .3, .4, 0, .8]],
       flyL: [[0, -.3, .15, .5, .4, .8], [.35, .84, .62, .16, .5, .8], [1, 0, .2, .4, 0, .8]] },
-    { sel: ".process", img: "hall", a: 1.777, water: -9, dim: .62, gain: 1.7,
+    { sel: ".process", img: "hall", a: 1.777, water: -9, dim: .36, gain: 1.7,
       cam: [[0, -.75, .02, 1.1, 0], [1, .42, .1, 1.25, .85]],
       flyP: [[0, .2, .15, .6, -.4, .8], [.25, -.7, .74, .17, -.5, .8], [.9, .7, .74, .17, .5, .8], [1, 0, .2, .4, 0, .9]],
       flyL: [[0, .2, .15, .5, -.4, .8], [.35, -.84, .62, .16, -.5, .8], [1, 0, .1, .4, 0, .9]] },
-    { sel: ".contact-cta", img: "hero", a: 1.5, water: -.3, dim: .68, dawn: 1, flock: 1,
+    { sel: ".contact-cta", img: "hero", a: 1.5, water: -.3, dim: .56, dawn: 1, flock: 1,
       cam: [[0, -.1, .02, 1.5, .5], [1, -.42, .16, 1.08, 0]],
       flyP: [[0, 0, -.1, .7, 0, .9], [.45, 0, .5, .5, .3, .8], [.75, .05, .56, .4, -.3, .9], [1, -.3, .78, .12, -.4, 1.1]],
       flyL: [[0, 0, -.1, .6, 0, .9], [.45, 0, .55, .36, .3, .8], [1, -.4, .8, .1, -.4, 1.1]] }
@@ -80,7 +80,7 @@
     desk: [-1.02, .02, 1.25], easel: [.84, .02, 1.45], dome: [-.14, -.1, 1.65], window: [1.14, .42, 1.45] };
   const go = (sel, img, from, to, o = {}) => {        // from / to: [x, y, 拡大, 前進量]
     const s = o.side || 0, k = o.flip || 1;
-    return Object.assign({ sel, img, a: PIC[img][0], water: PIC[img][1], gain: PIC[img][2], dim: .5, lead: .8, inVh: 1,
+    return Object.assign({ sel, img, a: PIC[img][0], water: PIC[img][1], gain: PIC[img][2], dim: .5, lead: .55, inVh: 1,
       cam: [[0, ...from], [1, ...to]],
       flyP: [[0, 0, .1, .7, -.4 * k, .7], [.4, .1 * k, .2, .6, .35 * k, .8], [1.05, .72 * k, .74, .17, .5 * k, .8]],
       flyL: s ? [[0, 0, .05, .55, .3 * s, .8], [.7, -s * .52, .02, .62, .45 * s, .65], [1.6, -s * .55, .3, .4, .5 * s, .75]]
@@ -101,7 +101,7 @@
       go(".about-main > section:nth-of-type(4)", "tree", [-.1, .7, 1.6, 0], [.03, .05, 1.15, .45], { flock: 1, dim: .36 }),
       go(".about-main > section:nth-of-type(5)", "atelier", [-1, .05, 1.15, 0], [.9, .1, 1.3, .32], { flip: -1, dim: .44 }),
       go(".profile-section", "sea", [.4, 0, 1.12, 0], [1.1, .1, 1.2, .5], { dim: .4 }),
-      go(".about-contact", "hero", [-.1, .02, 1.5, .5], [-.42, .16, 1.08, 0], { dim: .8, dawn: 1, flock: 1 })
+      go(".about-contact", "hero", [-.1, .02, 1.5, .5], [-.42, .16, 1.08, 0], { dim: .56, dawn: 1, flock: 1 })
     ],
     service: [
       top("atelier", [-1.02, .1, 2.2], [-.5, .05, 1.1, 0], { dim: .6 }),
@@ -109,7 +109,7 @@
       spot("#illustration", "easel", { side: -1, flip: -1 }),
       spot("#branding", "dome", { side: 1 }),
       spot("#digital-creative", "window", { side: -1, flip: -1 }),
-      go(".creative-direction", "hero", [-.1, .02, 1.5, .5], [-.42, .16, 1.08, 0], { dim: .78, dawn: 1, flock: 1 })
+      go(".creative-direction", "hero", [-.1, .02, 1.5, .5], [-.42, .16, 1.08, 0], { dim: .46, dawn: 1, flock: 1 })
     ],
     works: [
       top("tree", [-.16, .82, 3], [0, .3, 1.35, 0], { flock: 1, dim: .7 }),
@@ -123,22 +123,22 @@
       top("hall", [.42, .3, 2.2], [.3, .08, 1.1, 0], { dim: .7 }),
       go(".lunar-collection", "sea", [1.1, .34, 1.35, 0], [1.1, .3, 1.35, .3], { side: -1, dim: .78, moon: 1,
         flyP: [[0, 0, -.1, .6, -.4, .7], [.7, -.6, .2, .3, .4, .8], [1.4, -.74, .74, .17, .5, .8]] }),
-      spot("#price-web", "desk", { side: 1, lead: .55 }),
-      spot("#price-illustration", "easel", { side: -1, flip: -1, lead: .55 }),
-      spot("#price-branding", "dome", { side: 1, lead: .55 }),
-      spot("#price-sns", "window", { side: -1, flip: -1, lead: .55 }),
-      spot("#price-options", "window", { side: 1, lead: .3 }),
-      go(".price-payment", "hall", [-.75, .02, 1.1, 0], [0, .05, 1.15, .4], { dim: .5, lead: .6 }),
-      go(".price-notes", "hall", [.1, .05, 1.15, .4], [.45, .12, 1.25, .8], { dim: .56, lead: .4, flip: -1 })
+      spot("#price-web", "desk", { side: 1, lead: .4 }),
+      spot("#price-illustration", "easel", { side: -1, flip: -1, lead: .4 }),
+      spot("#price-branding", "dome", { side: 1, lead: .4 }),
+      spot("#price-sns", "window", { side: -1, flip: -1, lead: .4 }),
+      spot("#price-options", "window", { side: 1, lead: .25 }),
+      go(".price-payment", "hall", [-.75, .02, 1.1, 0], [0, .05, 1.15, .4], { dim: .5, lead: .4 }),
+      go(".price-notes", "hall", [.1, .05, 1.15, .4], [.45, .12, 1.25, .8], { dim: .56, lead: .3, flip: -1 })
     ],
     journal: [
       top("journal", [.68, .55, 2.4], [.55, .1, 1.12, 0], { dim: .62 }),
-      go(".journal-list", "journal", [-.7, -.1, 1.25, .1], [.95, .05, 1.2, .4], { dim: .55, lead: .7 })
+      go(".journal-list", "journal", [-.7, -.1, 1.25, .1], [.95, .05, 1.2, .4], { dim: .55, lead: .5 })
     ],
     contact: [
       top("studio", [1.26, .65, 2.4], [1.08, .2, 1.12, 0], { dim: .62, still: .75 }),
-      go("#main > section:nth-of-type(2)", "studio", [-.9, 0, 1.2, .1], [.2, .02, 1.2, .3], { dim: .55, lead: .7 }),
-      go("#main > section:nth-of-type(3)", "hero", [-.1, .02, 1.5, .5], [-.42, .16, 1.08, 0], { dim: .8, dawn: 1, flock: 1 })
+      go("#main > section:nth-of-type(2)", "studio", [-.9, 0, 1.2, .1], [.2, .02, 1.2, .3], { dim: .55, lead: .5 }),
+      go("#main > section:nth-of-type(3)", "hero", [-.1, .02, 1.5, .5], [-.42, .16, 1.08, 0], { dim: .56, dawn: 1, flock: 1 })
     ]
   };
   const SCENES = PAGES[Object.keys(PAGES).find(k => document.body.classList.contains(k))];
@@ -447,7 +447,7 @@ void main(){float r=length(gl_PointCoord-.5)*2.;float g=pow(max(1.-r,0.),2.2)+sm
     const ox = Math.sin(now * .31) * sway + px * .09, oy = Math.sin(now * .23 + 1) * sway * .5 + py * .05;
     // 文字を読んでいる間は背景を落ち着かせる
     const inTop = clamp((y + H / 2 - o.top) / H), outEnd = clamp((o.top + o.h - y - H / 2) / H);
-    let dim = mix(1, s.dim, smooth(.35, .8, inTop) * (i === SCENES.length - 1 ? 1 : smooth(.05, .4, outEnd)));
+    let dim = mix(1, s.dim, smooth(.12, .5, inTop) * (i === SCENES.length - 1 ? 1 : smooth(.05, .4, outEnd)));
     if (i === 0) dim = home ? 1 : mix(s.still, 1, smooth(.1, .6, sy / H)) * dim;
     return { p, v: Math.max(0, (y + H / 2 - o.top) / H), ph: s.moon ? moonPhase(y) : 9, cam: [lx * cz + ox, ly * cz + oy, cz], view: [lx, ly, hx, hy],
              info: [s.a, s.water, s.dawn && tex.dawn ? smooth(.12, .62, p) : 0, dim * (s.gain || 1)] };
